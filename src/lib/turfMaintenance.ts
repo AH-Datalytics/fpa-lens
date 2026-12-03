@@ -20,8 +20,36 @@ import type {
 export type AnyZone = OldGrassCuttingZone | OtherDistrictZone;
 export type KpiLevel = "green" | "amber" | "red";
 
-export function monthlyTargetAcres(zone: AnyZone): number {
-  return Math.round(zone.acres * zone.monthlyFrequency);
+/**
+ * Winter maintenance cycle (Levee Maintenance Administrator, Dec 3 2026,
+ * after consulting the turf supervisor): from November 1 to April 1 every
+ * year, each zone's target is ONE cycle per month, and that cycle can be a
+ * tractor cut or a string (weed-eater) cut. Turf growth slows in the cooler,
+ * drier months and crews shift to string cutting, herbicide and tree work.
+ * The regular per-zone frequency (`zone.monthlyFrequency`) resumes in April
+ * automatically; nobody has to flip anything. Zones already at 1x/mo
+ * (Lake Borgne Basin) are unchanged.
+ */
+export const WINTER_CYCLES_PER_MONTH = 1;
+
+/** True for November through March (1-indexed months). */
+export function isWinterMonth(month: number): boolean {
+  return month >= 11 || month <= 3;
+}
+
+export function isWinterSchedule(reportingMonth: ReportingMonth): boolean {
+  return isWinterMonth(reportingMonth.month);
+}
+
+/** Cycles per month the zone is graded against in the given reporting month. */
+export function targetCyclesPerMonth(zone: AnyZone, reportingMonth: ReportingMonth): number {
+  return isWinterSchedule(reportingMonth)
+    ? Math.min(zone.monthlyFrequency, WINTER_CYCLES_PER_MONTH)
+    : zone.monthlyFrequency;
+}
+
+export function monthlyTargetAcres(zone: AnyZone, reportingMonth: ReportingMonth): number {
+  return Math.round(zone.acres * targetCyclesPerMonth(zone, reportingMonth));
 }
 
 export function reachContribution(reach: Reach): number {
@@ -34,11 +62,13 @@ export function monthAcresDone(zone: AnyZone): number {
 
 /**
  * Position 0..1 of the Cycle 1 milestone on the monthly progress bar.
- * For 1×/mo zones returns null (no intermediate tick — the full bar is the cycle).
+ * For 1×/mo zones, and every zone under the winter schedule, returns null (no
+ * intermediate tick — the full bar is the cycle).
  */
-export function cycle1TickPosition(zone: AnyZone): number | null {
-  if (zone.monthlyFrequency <= 1) return null;
-  return 1 / zone.monthlyFrequency;
+export function cycle1TickPosition(zone: AnyZone, reportingMonth: ReportingMonth): number | null {
+  const cycles = targetCyclesPerMonth(zone, reportingMonth);
+  if (cycles <= 1) return null;
+  return 1 / cycles;
 }
 
 /**
@@ -114,7 +144,7 @@ export function computeMonthlyKpi(
   reportingMonth: ReportingMonth,
   today: Date = new Date(),
 ): MonthlyKpi {
-  const target = monthlyTargetAcres(zone);
+  const target = monthlyTargetAcres(zone, reportingMonth);
   const done = monthAcresDone(zone);
   const progressFraction = target > 0 ? done / target : 0;
 

@@ -16,7 +16,9 @@ import {
   computeMonthlyKpi,
   computeSystemTurfRollup,
   cycle1TickPosition,
+  isWinterSchedule,
   monthlyTargetAcres,
+  targetCyclesPerMonth,
   type AnyZone,
   type KpiLevel,
 } from "@/lib/turfMaintenance";
@@ -82,7 +84,7 @@ function ZoneProgressBody({
   // No reported actuals yet (e.g. EJLD — foreman hasn't started logging
   // weekly cumulative C1/C2 percentages). Show a neutral placeholder.
   if (!zone.hasReportedData) {
-    const target = monthlyTargetAcres(zone);
+    const target = monthlyTargetAcres(zone, grassCuttingData.reportingMonth);
     return (
       <div className="pt-3 border-t border-gray-100 space-y-2">
         <div className="flex justify-between items-baseline">
@@ -121,7 +123,7 @@ function ZoneProgressBody({
   );
   // The Cycle 1 tick marks acreage against the full monthly target, so it only
   // maps cleanly onto the acres bar; hide it in the pace view.
-  const tick = cycle1TickPosition(zone);
+  const tick = cycle1TickPosition(zone, grassCuttingData.reportingMonth);
   const tickPct = paceView || tick === null ? null : tick * 100;
 
   return (
@@ -227,12 +229,16 @@ function ZoneCardHeader({
   name,
   acres,
   monthlyFrequency,
+  winter,
 }: {
   color: string;
   darkBackground: boolean;
   name: string;
   acres: number;
+  /** Cycles per month this zone is graded against in the reporting month. */
   monthlyFrequency: number;
+  /** True when the winter schedule (Nov-Mar, 1 cycle/mo) sets the target. */
+  winter: boolean;
 }) {
   const monthlyTarget = Math.round(acres * monthlyFrequency);
   return (
@@ -250,7 +256,9 @@ function ZoneCardHeader({
       <p className="text-[11px] opacity-90 mt-1.5 leading-tight">
         <span className="font-bold">{acres.toLocaleString()} ac</span>
         {" · "}
-        <span className="font-bold">{monthlyFrequency}×/mo</span>
+        <span className="font-bold">
+          {monthlyFrequency}×/mo{winter ? " (winter)" : ""}
+        </span>
         {" · "}
         {monthlyTarget.toLocaleString()} ac target
       </p>
@@ -272,7 +280,8 @@ function OldZoneCard({
         darkBackground={zone.darkBackground}
         name={zone.name}
         acres={zone.acres}
-        monthlyFrequency={zone.monthlyFrequency}
+        monthlyFrequency={targetCyclesPerMonth(zone, grassCuttingData.reportingMonth)}
+        winter={isWinterSchedule(grassCuttingData.reportingMonth)}
       />
       <div className="p-4">
         <ReachList reaches={zone.reaches} />
@@ -296,7 +305,8 @@ function OtherZoneCard({
         darkBackground={zone.darkBackground}
         name={zone.name}
         acres={zone.acres}
-        monthlyFrequency={zone.monthlyFrequency}
+        monthlyFrequency={targetCyclesPerMonth(zone, grassCuttingData.reportingMonth)}
+        winter={isWinterSchedule(grassCuttingData.reportingMonth)}
       />
       <div className="p-4">
         <ReachList reaches={zone.reaches} />
@@ -324,6 +334,7 @@ export default function GrassCuttingPage() {
   // computeSystemTurfRollup); when nothing has reported yet the badge is gray.
   const allZonesForRollup: AnyZone[] = [...zones, ...ejldZones, ...lbbldZones];
   const rollup = computeSystemTurfRollup(allZonesForRollup, reportingMonth);
+  const winter = isWinterSchedule(reportingMonth);
   const onPaceCount = rollup.onPace;
   const rollupLevel: KpiLevel | null = rollup.level;
   const rollupBadgeLabel = rollup.badgeLabel;
@@ -463,6 +474,23 @@ export default function GrassCuttingPage() {
               reporting period and is updated weekly as the maintenance team
               submits progress.
             </p>
+            {winter && (
+              <div className="mt-4 rounded-lg border border-sky-200 bg-sky-50 p-4 flex items-start gap-2">
+                <Info
+                  className="h-4 w-4 text-sky-800 flex-shrink-0 mt-0.5"
+                  aria-hidden="true"
+                />
+                <p className="text-sm text-sky-900 leading-relaxed">
+                  <strong>Winter maintenance schedule in effect.</strong> From
+                  November 1 to April 1, turf grows more slowly and crews focus
+                  on string cutting, herbicide treatment, and tree maintenance.
+                  During these months each zone&apos;s target is one cycle per
+                  month, completed by tractor or string cutting, and the status
+                  colors show whether that winter target was met. The regular
+                  mowing schedule resumes in April.
+                </p>
+              </div>
+            )}
           </div>
         </section>
 
@@ -558,6 +586,8 @@ export default function GrassCuttingPage() {
               target (zone acres × cycles per month). The dark tick marks
               where Cycle 1 should land for zones running more than once per
               month.
+              {winter &&
+                " Under the winter schedule (November through March) every zone's target is one cycle per month, by tractor or string cutting, so the bar has no Cycle 1 tick."}
             </p>
             <Prose
               className="text-xs text-gray-700 leading-relaxed mb-2 [&_p]:m-0"
