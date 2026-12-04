@@ -46,14 +46,14 @@
     },
     {
       "year": 2026,
-      "totalEvents": 59,
+      "totalEvents": 62,
       "accidents": 3,
-      "incidents": 47,
+      "incidents": 50,
       "noFault": 9,
       "lostTime": 0,
       "injuries": 9,
-      "propertyDamageFpa": 47,
-      "propertyDamagePrivate": 25
+      "propertyDamageFpa": 49,
+      "propertyDamagePrivate": 26
     }
   ],
   "monthlyData": [
@@ -460,7 +460,14 @@
       "year": 2026,
       "month": 10,
       "accidents": 0,
-      "incidents": 7,
+      "incidents": 8,
+      "noFault": 0
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "accidents": 0,
+      "incidents": 2,
       "noFault": 0
     }
   ],
@@ -509,9 +516,9 @@
     },
     {
       "type": "Mobile Equipment",
-      "count": 56,
+      "count": 57,
       "accidents": 1,
-      "incidents": 48,
+      "incidents": 49,
       "noFault": 7
     },
     {
@@ -523,25 +530,49 @@
     },
     {
       "type": "Slip/Trip/Fall",
-      "count": 28,
+      "count": 27,
       "accidents": 13,
-      "incidents": 15,
+      "incidents": 14,
       "noFault": 0
     },
     {
       "type": "Vehicle",
-      "count": 132,
+      "count": 133,
       "accidents": 3,
-      "incidents": 84,
+      "incidents": 85,
       "noFault": 45
     }
   ],
   "recentEvents": [
     {
+      "date": "2026-11-04",
+      "month": "November",
+      "year": 2026,
+      "eventType": "Not categorized",
+      "classification": "other",
+      "isAtFault": true,
+      "isLostTime": false,
+      "hasInjury": false,
+      "hasDamage": false,
+      "hasPrivatePropertyDamage": false
+    },
+    {
+      "date": "2026-11-04",
+      "month": "November",
+      "year": 2026,
+      "eventType": "Vehicle",
+      "classification": "damage",
+      "isAtFault": true,
+      "isLostTime": false,
+      "hasInjury": false,
+      "hasDamage": true,
+      "hasPrivatePropertyDamage": true
+    },
+    {
       "date": "2026-10-26",
       "month": "October",
       "year": 2026,
-      "eventType": "Vehicle",
+      "eventType": "Mobile Equipment",
       "classification": "other",
       "isAtFault": true,
       "isLostTime": false,
@@ -572,6 +603,18 @@
       "hasInjury": false,
       "hasDamage": true,
       "hasPrivatePropertyDamage": true
+    },
+    {
+      "date": "2026-10-16",
+      "month": "October",
+      "year": 2026,
+      "eventType": "Vehicle",
+      "classification": "damage",
+      "isAtFault": true,
+      "isLostTime": false,
+      "hasInjury": false,
+      "hasDamage": true,
+      "hasPrivatePropertyDamage": false
     },
     {
       "date": "2026-10-13",
@@ -649,7 +692,7 @@
       "date": "2026-09-21",
       "month": "September",
       "year": 2026,
-      "eventType": "Slip/Trip/Fall",
+      "eventType": "Not categorized",
       "classification": "other",
       "isAtFault": true,
       "isLostTime": false,

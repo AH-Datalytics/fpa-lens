@@ -1,8 +1,8 @@
 {
   "reportingMonth": {
-    "label": "November 2026",
+    "label": "December 2026",
     "year": 2026,
-    "month": 11
+    "month": 12
   },
   "source": "turf-maintenance_2026.xlsx",
   "warnings": [],
@@ -10,8 +10,8 @@
     {
       "zone": "EJ Lakefront Reach 1-5",
       "reach": "St. Charles/Jeff Parish line to 17th St. Canal on EJ side",
-      "cycle1Pct": 1.0,
-      "cycle2Pct": 1.0,
+      "cycle1Pct": 0.25,
+      "cycle2Pct": null,
       "c1CompletedOn": null,
       "c2CompletedOn": null
     },
@@ -19,15 +19,15 @@
       "zone": "EJ MRL",
       "reach": "Monticello to Alliance",
       "cycle1Pct": 1.0,
-      "cycle2Pct": 1.0,
+      "cycle2Pct": null,
       "c1CompletedOn": null,
       "c2CompletedOn": null
     },
     {
       "zone": "EJ MRL",
       "reach": "St. Charles/Jeff Parish line",
-      "cycle1Pct": 1.0,
-      "cycle2Pct": 1.0,
+      "cycle1Pct": 0.0,
+      "cycle2Pct": null,
       "c1CompletedOn": null,
       "c2CompletedOn": null
     },
@@ -35,46 +35,14 @@
       "zone": "EJ West Return",
       "reach": "Airline Hwy & Lesan Dr to St. Charles/Jeff Parish line (Reach 1)",
       "cycle1Pct": 1.0,
-      "cycle2Pct": 1.0,
+      "cycle2Pct": null,
       "c1CompletedOn": null,
       "c2CompletedOn": null
     },
     {
       "zone": "EJ East Return",
       "reach": "Along 17th St. Canal to Pinks St",
-      "cycle1Pct": 1.0,
-      "cycle2Pct": 1.0,
-      "c1CompletedOn": null,
-      "c2CompletedOn": null
-    },
-    {
-      "zone": "LPV-144 through LPV-149",
-      "reach": "Bayou Dupre Structure (St. Bernard side) to HWY 39 at MRL",
-      "cycle1Pct": 1.0,
-      "cycle2Pct": null,
-      "c1CompletedOn": null,
-      "c2CompletedOn": null
-    },
-    {
-      "zone": "Non-Federal Back Levee/NFL",
-      "reach": "40 Arpent - Orleans Parish line to Hwy 46 Reggion in Lower St Bernard",
-      "cycle1Pct": 1.0,
-      "cycle2Pct": null,
-      "c1CompletedOn": null,
-      "c2CompletedOn": null
-    },
-    {
-      "zone": "LPV-145",
-      "reach": "\"The Island\" (Bayou Bienvenue Structure to Bayou Dupre Structure)",
       "cycle1Pct": 0.0,
-      "cycle2Pct": null,
-      "c1CompletedOn": null,
-      "c2CompletedOn": null
-    },
-    {
-      "zone": "MRL",
-      "reach": "Mississippi River Levee at HWY 39 to Arabi (Orleans Parish line)",
-      "cycle1Pct": 1.0,
       "cycle2Pct": null,
       "c1CompletedOn": null,
       "c2CompletedOn": null
