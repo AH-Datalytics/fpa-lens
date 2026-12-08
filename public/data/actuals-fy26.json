@@ -1,7 +1,7 @@
 {
-  "period": "FY27 YTD through October 31, 2026",
-  "periodLabel": "Jul 2026 - Oct 2026",
-  "lastUpdated": "2026-10-31",
+  "period": "FY27 YTD through November 30, 2026",
+  "periodLabel": "Jul 2026 - Nov 2026",
+  "lastUpdated": "2026-11-30",
   "fiscalYear": 2027,
   "entities": {
     "wholeEntity": {
@@ -10,14 +10,14 @@
         "categories": [
           {
             "name": "Tax Revenue",
-            "ytdActual": 1318440.39,
-            "ytdBudget": 1248262.46,
-            "variancePct": 5.6,
+            "ytdActual": 1393571.3,
+            "ytdBudget": 2071339.02,
+            "variancePct": -32.7,
             "totalBudget": 79380800.0
           },
           {
             "name": "Grant Revenue",
-            "ytdActual": 507.44,
+            "ytdActual": 563.82,
             "ytdBudget": 0.0,
             "variancePct": "unbudgeted",
             "totalBudget": 0.0
@@ -31,24 +31,24 @@
           },
           {
             "name": "Interest Income",
-            "ytdActual": 1195951.2,
-            "ytdBudget": 2481062.97,
-            "variancePct": -51.8,
+            "ytdActual": 2580273.94,
+            "ytdBudget": 3058754.3,
+            "variancePct": -15.6,
             "totalBudget": 7722150.0
           },
           {
             "name": "Misc Revenue",
-            "ytdActual": 3119638.92,
-            "ytdBudget": 92896.33,
-            "variancePct": 3258.2,
+            "ytdActual": 3141843.77,
+            "ytdBudget": 3149627.03,
+            "variancePct": -0.2,
             "totalBudget": 3724400.0
           }
         ],
         "total": {
           "name": "Total Revenue",
-          "ytdActual": 5634537.95,
-          "ytdBudget": 3822221.76,
-          "variancePct": 47.4,
+          "ytdActual": 7116252.83,
+          "ytdBudget": 8279720.35,
+          "variancePct": -14.1,
           "totalBudget": 92403850.0
         }
       },
@@ -57,51 +57,51 @@
           "categories": [
             {
               "name": "Personnel Services",
-              "ytdActual": 7518048.94,
-              "ytdBudget": 13533100.24,
-              "variancePct": -44.4,
+              "ytdActual": 12258686.74,
+              "ytdBudget": 16851874.55,
+              "variancePct": -27.3,
               "totalBudget": 40083300.0
             },
             {
               "name": "Training",
-              "ytdActual": 21183.14,
-              "ytdBudget": 156713.93,
-              "variancePct": -86.5,
+              "ytdActual": 31080.38,
+              "ytdBudget": 207120.32,
+              "variancePct": -85.0,
               "totalBudget": 454900.0
             },
             {
               "name": "Professional Svcs",
-              "ytdActual": 86308.67,
-              "ytdBudget": 315200.0,
-              "variancePct": -72.6,
+              "ytdActual": 186717.11,
+              "ytdBudget": 400200.0,
+              "variancePct": -53.3,
               "totalBudget": 890200.0
             },
             {
               "name": "Contractuals",
-              "ytdActual": 2627644.64,
-              "ytdBudget": 3407682.71,
-              "variancePct": -22.9,
+              "ytdActual": 2995367.37,
+              "ytdBudget": 4126089.92,
+              "variancePct": -27.4,
               "totalBudget": 10341200.0
             },
             {
               "name": "Materials & Supplies",
-              "ytdActual": 1171467.06,
-              "ytdBudget": 1345106.62,
-              "variancePct": -12.9,
+              "ytdActual": 1377994.42,
+              "ytdBudget": 1625947.45,
+              "variancePct": -15.2,
               "totalBudget": 3884500.0
             },
             {
               "name": "Equipments",
-              "ytdActual": 1119472.91,
-              "ytdBudget": 1421353.0,
-              "variancePct": -21.2,
+              "ytdActual": 1258036.11,
+              "ytdBudget": 1476676.0,
+              "variancePct": -14.8,
               "totalBudget": 2246000.0
             },
             {
               "name": "Other Charges",
-              "ytdActual": 43559.73,
-              "ytdBudget": 30496.7,
-              "variancePct": 42.8,
+              "ytdActual": 46030.24,
+              "ytdBudget": 45287.97,
+              "variancePct": 1.6,
               "totalBudget": 2775250.0
             },
             {
@@ -114,9 +114,9 @@
           ],
           "total": {
             "name": "Total O&M",
-            "ytdActual": 12587685.09,
-            "ytdBudget": 20209653.2,
-            "variancePct": -37.7,
+            "ytdActual": 18153912.37,
+            "ytdBudget": 24733196.21,
+            "variancePct": -26.6,
             "totalBudget": 60675350.0
           }
         },
@@ -124,124 +124,124 @@
           "categories": [
             {
               "name": "Projects",
-              "ytdActual": 2024484.62,
-              "ytdBudget": 1976487.99,
-              "variancePct": 2.4,
+              "ytdActual": 2818026.29,
+              "ytdBudget": 3571643.33,
+              "variancePct": -21.1,
               "totalBudget": 30671950.0
             }
           ],
           "total": {
-            "ytdActual": 2024484.62,
-            "ytdBudget": 1976487.99,
-            "variancePct": 2.4,
+            "ytdActual": 2818026.29,
+            "ytdBudget": 3571643.33,
+            "variancePct": -21.1,
             "totalBudget": 30671950.0
           }
         },
         "grandTotal": {
           "name": "Total Expenses",
-          "ytdActual": 14612169.71,
-          "ytdBudget": 22186141.19,
-          "variancePct": -34.1,
+          "ytdActual": 20971938.66,
+          "ytdBudget": 28304839.54,
+          "variancePct": -25.9,
           "totalBudget": 91347300.0
         }
       },
       "sourcesUses": {
         "name": "Sources & Uses",
-        "ytdActual": 636975.84,
+        "ytdActual": 868534.6,
         "ytdBudget": 0.0,
         "variancePct": "unbudgeted",
         "totalBudget": 0.0
       },
       "netChange": {
         "name": "Net Change in Fund Balance",
-        "ytdActual": -8340655.92,
-        "ytdBudget": -18363919.43,
-        "variancePct": -54.6,
+        "ytdActual": -12987151.23,
+        "ytdBudget": -20025119.19,
+        "variancePct": -35.1,
         "totalBudget": 1056550.0
       },
       "departments": [
         {
           "name": "Administration",
-          "ytdActual": 27564.94,
-          "ytdBudget": 18996.7,
-          "variancePct": 45.1,
+          "ytdActual": 28950.24,
+          "ytdBudget": 31987.97,
+          "variancePct": -9.5,
           "totalBudget": 2743800.0
         },
         {
           "name": "Executive",
-          "ytdActual": 1229513.32,
-          "ytdBudget": 2026985.59,
-          "variancePct": -39.3,
+          "ytdActual": 1661179.52,
+          "ytdBudget": 2320222.59,
+          "variancePct": -28.4,
           "totalBudget": 6026100.0
         },
         {
           "name": "Commissioner",
-          "ytdActual": 55245.53,
-          "ytdBudget": 94958.36,
-          "variancePct": -41.8,
+          "ytdActual": 120505.6,
+          "ytdBudget": 107291.7,
+          "variancePct": 12.3,
           "totalBudget": 330500.0
         },
         {
           "name": "Finance",
-          "ytdActual": 514670.36,
-          "ytdBudget": 749599.96,
-          "variancePct": -31.3,
+          "ytdActual": 762964.09,
+          "ytdBudget": 952999.95,
+          "variancePct": -19.9,
           "totalBudget": 2218300.0
         },
         {
           "name": "Human Resource",
-          "ytdActual": 346440.28,
-          "ytdBudget": 575230.0,
-          "variancePct": -39.8,
+          "ytdActual": 475477.78,
+          "ytdBudget": 687735.0,
+          "variancePct": -30.9,
           "totalBudget": 1480000.0
         },
         {
           "name": "Information Technology",
-          "ytdActual": 516288.52,
-          "ytdBudget": 863490.88,
-          "variancePct": -40.2,
+          "ytdActual": 685476.56,
+          "ytdBudget": 1023479.52,
+          "variancePct": -33.0,
           "totalBudget": 2146900.0
         },
         {
           "name": "Police",
-          "ytdActual": 2963283.32,
-          "ytdBudget": 5029323.15,
-          "variancePct": -41.1,
+          "ytdActual": 4210687.73,
+          "ytdBudget": 6187278.27,
+          "variancePct": -31.9,
           "totalBudget": 13643650.0
         },
         {
           "name": "Engineering",
-          "ytdActual": 569522.02,
-          "ytdBudget": 1063149.96,
-          "variancePct": -46.4,
+          "ytdActual": 879535.47,
+          "ytdBudget": 1345649.95,
+          "variancePct": -34.6,
           "totalBudget": 3143600.0
         },
         {
           "name": "Maintenance",
-          "ytdActual": 4361147.89,
-          "ytdBudget": 6685184.88,
-          "variancePct": -34.8,
+          "ytdActual": 6516788.3,
+          "ytdBudget": 8244109.85,
+          "variancePct": -21.0,
           "totalBudget": 20113400.0
         },
         {
           "name": "Operations",
-          "ytdActual": 1804177.67,
-          "ytdBudget": 2669366.72,
-          "variancePct": -32.4,
+          "ytdActual": 2412210.46,
+          "ytdBudget": 3290733.41,
+          "variancePct": -26.7,
           "totalBudget": 7529000.0
         },
         {
           "name": "Retiree",
-          "ytdActual": 199831.24,
-          "ytdBudget": 433367.0,
-          "variancePct": -53.9,
+          "ytdActual": 400136.62,
+          "ytdBudget": 541708.0,
+          "variancePct": -26.1,
           "totalBudget": 1300100.0
         },
         {
           "name": "Projects",
-          "ytdActual": 2024484.62,
-          "ytdBudget": 1976487.99,
-          "variancePct": 2.4,
+          "ytdActual": 2818026.29,
+          "ytdBudget": 3571643.33,
+          "variancePct": -21.1,
           "totalBudget": 30671950.0
         }
       ]
@@ -252,9 +252,9 @@
         "categories": [
           {
             "name": "Tax Revenue",
-            "ytdActual": 1176047.75,
-            "ytdBudget": 1166239.41,
-            "variancePct": 0.8,
+            "ytdActual": 1245313.16,
+            "ytdBudget": 1981865.49,
+            "variancePct": -37.2,
             "totalBudget": 62947000.0
           },
           {
@@ -273,24 +273,24 @@
           },
           {
             "name": "Interest Income",
-            "ytdActual": 925631.55,
-            "ytdBudget": 1877312.97,
-            "variancePct": -50.7,
+            "ytdActual": 2023425.25,
+            "ytdBudget": 2304066.8,
+            "variancePct": -12.2,
             "totalBudget": 5910900.0
           },
           {
             "name": "Misc Revenue",
-            "ytdActual": 3058621.82,
-            "ytdBudget": 20166.68,
-            "variancePct": 15066.7,
+            "ytdActual": 3065434.07,
+            "ytdBudget": 2944508.35,
+            "variancePct": 4.1,
             "totalBudget": 3044800.0
           }
         ],
         "total": {
           "name": "Total Revenue",
-          "ytdActual": 5269157.31,
-          "ytdBudget": 3224669.06,
-          "variancePct": 63.4,
+          "ytdActual": 6443028.67,
+          "ytdBudget": 7391390.64,
+          "variancePct": -12.8,
           "totalBudget": 73576400.0
         }
       },
@@ -299,66 +299,66 @@
           "categories": [
             {
               "name": "Personnel Services",
-              "ytdActual": 4045287.01,
-              "ytdBudget": 7194999.32,
-              "variancePct": -43.8,
+              "ytdActual": 6586075.05,
+              "ytdBudget": 8951250.65,
+              "variancePct": -26.4,
               "totalBudget": 21245000.0
             },
             {
               "name": "Training",
-              "ytdActual": 7061.5,
-              "ytdBudget": 51500.0,
-              "variancePct": -86.3,
+              "ytdActual": 10459.21,
+              "ytdBudget": 76000.0,
+              "variancePct": -86.2,
               "totalBudget": 118000.0
             },
             {
               "name": "Professional Svcs",
-              "ytdActual": 30698.7,
-              "ytdBudget": 166666.68,
-              "variancePct": -81.6,
+              "ytdActual": 36243.2,
+              "ytdBudget": 208333.35,
+              "variancePct": -82.6,
               "totalBudget": 500000.0
             },
             {
               "name": "Contractuals",
-              "ytdActual": 1176114.38,
-              "ytdBudget": 1527558.25,
-              "variancePct": -23.0,
+              "ytdActual": 1346435.98,
+              "ytdBudget": 1996208.23,
+              "variancePct": -32.6,
               "totalBudget": 4775100.0
             },
             {
               "name": "Materials & Supplies",
-              "ytdActual": 821628.52,
-              "ytdBudget": 926759.94,
-              "variancePct": -11.3,
+              "ytdActual": 954892.56,
+              "ytdBudget": 1130976.6,
+              "variancePct": -15.6,
               "totalBudget": 2775100.0
             },
             {
               "name": "Equipments",
-              "ytdActual": 602651.25,
-              "ytdBudget": 600353.0,
-              "variancePct": 0.4,
+              "ytdActual": 614701.45,
+              "ytdBudget": 655676.0,
+              "variancePct": -6.2,
               "totalBudget": 1019000.0
             },
             {
               "name": "Other Charges",
-              "ytdActual": 26432.86,
-              "ytdBudget": 25463.38,
-              "variancePct": 3.8,
+              "ytdActual": 28458.66,
+              "ytdBudget": 39346.32,
+              "variancePct": -27.7,
               "totalBudget": 2149600.0
             },
             {
               "name": "Cost Sharing",
-              "ytdActual": 1859634.69,
-              "ytdBudget": 3239166.64,
-              "variancePct": -42.6,
+              "ytdActual": 2793509.34,
+              "ytdBudget": 4048958.3,
+              "variancePct": -31.0,
               "totalBudget": 9717500.0
             }
           ],
           "total": {
             "name": "Total O&M",
-            "ytdActual": 8569508.91,
-            "ytdBudget": 13732467.21,
-            "variancePct": -37.6,
+            "ytdActual": 12370775.45,
+            "ytdBudget": 17106749.45,
+            "variancePct": -27.7,
             "totalBudget": 42299300.0
           }
         },
@@ -366,90 +366,83 @@
           "categories": [
             {
               "name": "Projects",
-              "ytdActual": 1095532.04,
-              "ytdBudget": 1370838.06,
-              "variancePct": -20.1,
+              "ytdActual": 1318316.98,
+              "ytdBudget": 2828795.06,
+              "variancePct": -53.4,
               "totalBudget": 21726950.0
             }
           ],
           "total": {
-            "ytdActual": 1095532.04,
-            "ytdBudget": 1370838.06,
-            "variancePct": -20.1,
+            "ytdActual": 1318316.98,
+            "ytdBudget": 2828795.06,
+            "variancePct": -53.4,
             "totalBudget": 21726950.0
           }
         },
         "grandTotal": {
           "name": "Total Expenses",
-          "ytdActual": 9665040.95,
-          "ytdBudget": 15103305.27,
-          "variancePct": -36.0,
+          "ytdActual": 13689092.43,
+          "ytdBudget": 19935544.51,
+          "variancePct": -31.3,
           "totalBudget": 64026250.0
         }
       },
       "sourcesUses": {
         "name": "Sources & Uses",
-        "ytdActual": 363467.06,
+        "ytdActual": 595025.82,
         "ytdBudget": 0.0,
         "variancePct": "unbudgeted",
         "totalBudget": 0.0
       },
       "netChange": {
         "name": "Net Change in Fund Balance",
-        "ytdActual": -4032416.58,
-        "ytdBudget": -11878636.21,
-        "variancePct": -66.1,
+        "ytdActual": -6651037.94,
+        "ytdBudget": -12544153.87,
+        "variancePct": -47.0,
         "totalBudget": 9550150.0
       },
       "departments": [
         {
           "name": "Administration",
-          "ytdActual": 23545.94,
-          "ytdBudget": 18996.7,
-          "variancePct": 23.9,
-          "totalBudget": 2132700.0
+          "ytdActual": 13253.43,
+          "ytdBudget": 16602.58,
+          "variancePct": -20.2,
+          "totalBudget": 1130600.0
         },
         {
           "name": "Executive",
-          "ytdActual": 2020445.13,
-          "ytdBudget": 3551325.04,
-          "variancePct": -43.1,
+          "ytdActual": 2958583.1,
+          "ytdBudget": 4424000.05,
+          "variancePct": -33.1,
           "totalBudget": 10684300.0
         },
         {
           "name": "Police",
-          "ytdActual": 1665438.44,
-          "ytdBudget": 2587752.83,
-          "variancePct": -35.6,
+          "ytdActual": 2309700.43,
+          "ytdBudget": 3280334.12,
+          "variancePct": -29.6,
           "totalBudget": 7286700.0
         },
         {
           "name": "Maintenance",
-          "ytdActual": 2961050.22,
-          "ytdBudget": 4707326.6,
-          "variancePct": -37.1,
+          "ytdActual": 4470388.04,
+          "ytdBudget": 5832568.25,
+          "variancePct": -23.4,
           "totalBudget": 14073500.0
         },
         {
           "name": "Operations",
-          "ytdActual": 1797826.9,
-          "ytdBudget": 2645700.04,
-          "variancePct": -32.0,
+          "ytdActual": 2405590.18,
+          "ytdBudget": 3261150.06,
+          "variancePct": -26.2,
           "totalBudget": 7458000.0
         },
         {
           "name": "Retiree",
-          "ytdActual": 101202.28,
-          "ytdBudget": 221366.0,
-          "variancePct": -54.3,
+          "ytdActual": 201557.46,
+          "ytdBudget": 276709.0,
+          "variancePct": -27.2,
           "totalBudget": 664100.0
-        },
-        {
-          "name": "Projects",
-          "ytdActual": 1095532.04,
-          "ytdBudget": 1370838.06,
-          "variancePct": -20.1,
-          "totalBudget": 21726950.0
         }
       ]
     },
@@ -460,8 +453,8 @@
           {
             "name": "Tax Revenue",
             "ytdActual": 124298.72,
-            "ytdBudget": 81397.1,
-            "variancePct": 52.7,
+            "ytdBudget": 83062.4,
+            "variancePct": 49.6,
             "totalBudget": 12443200.0
           },
           {
@@ -473,24 +466,24 @@
           },
           {
             "name": "Interest Income",
-            "ytdActual": 232452.34,
-            "ytdBudget": 555166.68,
-            "variancePct": -58.1,
+            "ytdActual": 506199.3,
+            "ytdBudget": 693958.35,
+            "variancePct": -27.1,
             "totalBudget": 1665500.0
           },
           {
             "name": "Misc Revenue",
-            "ytdActual": 4694.15,
-            "ytdBudget": 6400.0,
-            "variancePct": -26.7,
+            "ytdActual": 6859.15,
+            "ytdBudget": 127950.0,
+            "variancePct": -94.6,
             "totalBudget": 316900.0
           }
         ],
         "total": {
           "name": "Total Revenue",
-          "ytdActual": 361445.21,
-          "ytdBudget": 642963.78,
-          "variancePct": -43.8,
+          "ytdActual": 637357.17,
+          "ytdBudget": 904970.75,
+          "variancePct": -29.6,
           "totalBudget": 14809200.0
         }
       },
@@ -499,66 +492,66 @@
           "categories": [
             {
               "name": "Personnel Services",
-              "ytdActual": 1277082.84,
-              "ytdBudget": 2414233.6,
-              "variancePct": -47.1,
+              "ytdActual": 2081011.97,
+              "ytdBudget": 3007791.25,
+              "variancePct": -30.8,
               "totalBudget": 7162700.0
             },
             {
               "name": "Training",
-              "ytdActual": 125.0,
-              "ytdBudget": 6000.0,
-              "variancePct": -97.9,
+              "ytdActual": 720.0,
+              "ytdBudget": 7500.0,
+              "variancePct": -90.4,
               "totalBudget": 20000.0
             },
             {
               "name": "Professional Svcs",
               "ytdActual": 0.0,
-              "ytdBudget": 33333.32,
+              "ytdBudget": 41666.65,
               "variancePct": -100.0,
               "totalBudget": 100000.0
             },
             {
               "name": "Contractuals",
-              "ytdActual": 169259.86,
-              "ytdBudget": 352599.21,
-              "variancePct": -52.0,
+              "ytdActual": 205433.27,
+              "ytdBudget": 414573.38,
+              "variancePct": -50.4,
               "totalBudget": 1119900.0
             },
             {
               "name": "Materials & Supplies",
-              "ytdActual": 205175.62,
-              "ytdBudget": 206096.64,
-              "variancePct": -0.4,
+              "ytdActual": 245211.77,
+              "ytdBudget": 254395.8,
+              "variancePct": -3.6,
               "totalBudget": 658800.0
             },
             {
               "name": "Equipments",
-              "ytdActual": 464166.57,
+              "ytdActual": 564749.02,
               "ytdBudget": 636000.0,
-              "variancePct": -27.0,
+              "variancePct": -11.2,
               "totalBudget": 974000.0
             },
             {
               "name": "Other Charges",
-              "ytdActual": 4553.0,
-              "ytdBudget": 1633.32,
-              "variancePct": 178.8,
+              "ytdActual": 4578.0,
+              "ytdBudget": 1766.65,
+              "variancePct": 159.1,
               "totalBudget": 492150.0
             },
             {
               "name": "Cost Sharing",
-              "ytdActual": 823531.49,
-              "ytdBudget": 1516166.68,
-              "variancePct": -45.7,
+              "ytdActual": 1225170.03,
+              "ytdBudget": 1895208.35,
+              "variancePct": -35.4,
               "totalBudget": 4548500.0
             }
           ],
           "total": {
             "name": "Total O&M",
-            "ytdActual": 2943894.38,
-            "ytdBudget": 5166062.77,
-            "variancePct": -43.0,
+            "ytdActual": 4326874.06,
+            "ytdBudget": 6258902.08,
+            "variancePct": -30.9,
             "totalBudget": 15076050.0
           }
         },
@@ -566,24 +559,24 @@
           "categories": [
             {
               "name": "Projects",
-              "ytdActual": 840829.77,
-              "ytdBudget": 431900.53,
-              "variancePct": 94.7,
+              "ytdActual": 1399021.91,
+              "ytdBudget": 520789.42,
+              "variancePct": 168.6,
               "totalBudget": 7065000.0
             }
           ],
           "total": {
-            "ytdActual": 840829.77,
-            "ytdBudget": 431900.53,
-            "variancePct": 94.7,
+            "ytdActual": 1399021.91,
+            "ytdBudget": 520789.42,
+            "variancePct": 168.6,
             "totalBudget": 7065000.0
           }
         },
         "grandTotal": {
           "name": "Total Expenses",
-          "ytdActual": 3784724.15,
-          "ytdBudget": 5597963.3,
-          "variancePct": -32.4,
+          "ytdActual": 5725895.97,
+          "ytdBudget": 6779691.5,
+          "variancePct": -15.5,
           "totalBudget": 22141050.0
         }
       },
@@ -596,9 +589,9 @@
       },
       "netChange": {
         "name": "Net Change in Fund Balance",
-        "ytdActual": -3034770.16,
-        "ytdBudget": -4954999.52,
-        "variancePct": -38.8,
+        "ytdActual": -4700030.02,
+        "ytdBudget": -5874720.75,
+        "variancePct": -20.0,
         "totalBudget": -7331850.0
       },
       "departments": [
@@ -611,37 +604,37 @@
         },
         {
           "name": "Executive",
-          "ytdActual": 751107.91,
-          "ytdBudget": 1602067.21,
-          "variancePct": -53.1,
+          "ytdActual": 1165263.37,
+          "ytdBudget": 1997733.38,
+          "variancePct": -41.7,
           "totalBudget": 4780800.0
         },
         {
           "name": "Police",
-          "ytdActual": 1256464.15,
-          "ytdBudget": 2245337.0,
-          "variancePct": -44.0,
+          "ytdActual": 1816489.15,
+          "ytdBudget": 2661652.5,
+          "variancePct": -31.8,
           "totalBudget": 5768250.0
         },
         {
           "name": "Maintenance",
-          "ytdActual": 899380.38,
-          "ytdBudget": 1235991.56,
-          "variancePct": -27.2,
+          "ytdActual": 1275281.66,
+          "ytdBudget": 1496183.2,
+          "variancePct": -14.8,
           "totalBudget": 3790300.0
         },
         {
           "name": "Retiree",
-          "ytdActual": 32897.94,
-          "ytdBudget": 82667.0,
-          "variancePct": -60.2,
+          "ytdActual": 65795.88,
+          "ytdBudget": 103333.0,
+          "variancePct": -36.3,
           "totalBudget": 248000.0
         },
         {
           "name": "Projects",
-          "ytdActual": 840829.77,
-          "ytdBudget": 431900.53,
-          "variancePct": 94.7,
+          "ytdActual": 1399021.91,
+          "ytdBudget": 520789.42,
+          "variancePct": 168.6,
           "totalBudget": 7065000.0
         }
       ]
@@ -652,9 +645,9 @@
         "categories": [
           {
             "name": "Tax Revenue",
-            "ytdActual": 18093.92,
-            "ytdBudget": 625.95,
-            "variancePct": 2790.6,
+            "ytdActual": 23959.42,
+            "ytdBudget": 6411.13,
+            "variancePct": 273.7,
             "totalBudget": 3990600.0
           },
           {
@@ -666,24 +659,24 @@
           },
           {
             "name": "Interest Income",
-            "ytdActual": 28853.18,
-            "ytdBudget": 33250.0,
-            "variancePct": -13.2,
+            "ytdActual": 37578.48,
+            "ytdBudget": 41562.5,
+            "variancePct": -9.6,
             "totalBudget": 99750.0
           },
           {
             "name": "Misc Revenue",
-            "ytdActual": 286.07,
-            "ytdBudget": 300.0,
-            "variancePct": -4.6,
+            "ytdActual": 421.07,
+            "ytdBudget": 375.0,
+            "variancePct": 12.3,
             "totalBudget": 6300.0
           }
         ],
         "total": {
           "name": "Total Revenue",
-          "ytdActual": 47233.17,
-          "ytdBudget": 34175.95,
-          "variancePct": 38.2,
+          "ytdActual": 61958.97,
+          "ytdBudget": 48348.63,
+          "variancePct": 28.2,
           "totalBudget": 4259650.0
         }
       },
@@ -692,9 +685,9 @@
           "categories": [
             {
               "name": "Personnel Services",
-              "ytdActual": 328023.32,
-              "ytdBudget": 527800.32,
-              "variancePct": -37.9,
+              "ytdActual": 538009.31,
+              "ytdBudget": 652249.65,
+              "variancePct": -17.5,
               "totalBudget": 1523400.0
             },
             {
@@ -713,16 +706,16 @@
             },
             {
               "name": "Contractuals",
-              "ytdActual": 37018.09,
-              "ytdBudget": 79996.72,
-              "variancePct": -53.7,
+              "ytdActual": 45195.93,
+              "ytdBudget": 96208.4,
+              "variancePct": -53.0,
               "totalBudget": 252500.0
             },
             {
               "name": "Materials & Supplies",
-              "ytdActual": 61161.23,
-              "ytdBudget": 39500.04,
-              "variancePct": 54.8,
+              "ytdActual": 76516.73,
+              "ytdBudget": 48750.05,
+              "variancePct": 57.0,
               "totalBudget": 121000.0
             },
             {
@@ -735,23 +728,23 @@
             {
               "name": "Other Charges",
               "ytdActual": 0.0,
-              "ytdBudget": 200.0,
+              "ytdBudget": 250.0,
               "variancePct": -100.0,
               "totalBudget": 123000.0
             },
             {
               "name": "Cost Sharing",
-              "ytdActual": 353001.62,
-              "ytdBudget": 564883.32,
-              "variancePct": -37.5,
+              "ytdActual": 475082.83,
+              "ytdBudget": 665866.65,
+              "variancePct": -28.7,
               "totalBudget": 1855600.0
             }
           ],
           "total": {
             "name": "Total O&M",
-            "ytdActual": 779204.26,
-            "ytdBudget": 1212580.4,
-            "variancePct": -35.7,
+            "ytdActual": 1134804.8,
+            "ytdBudget": 1463524.75,
+            "variancePct": -22.5,
             "totalBudget": 3943700.0
           }
         },
@@ -760,23 +753,23 @@
             {
               "name": "Projects",
               "ytdActual": 86944.05,
-              "ytdBudget": 173749.4,
-              "variancePct": -50.0,
+              "ytdBudget": 222058.85,
+              "variancePct": -60.8,
               "totalBudget": 1880000.0
             }
           ],
           "total": {
             "ytdActual": 86944.05,
-            "ytdBudget": 173749.4,
-            "variancePct": -50.0,
+            "ytdBudget": 222058.85,
+            "variancePct": -60.8,
             "totalBudget": 1880000.0
           }
         },
         "grandTotal": {
           "name": "Total Expenses",
-          "ytdActual": 866148.31,
-          "ytdBudget": 1386329.8,
-          "variancePct": -37.5,
+          "ytdActual": 1221748.85,
+          "ytdBudget": 1685583.6,
+          "variancePct": -27.5,
           "totalBudget": 5823700.0
         }
       },
@@ -789,9 +782,9 @@
       },
       "netChange": {
         "name": "Net Change in Fund Balance",
-        "ytdActual": -818915.14,
-        "ytdBudget": -1352153.85,
-        "variancePct": -39.4,
+        "ytdActual": -1159789.88,
+        "ytdBudget": -1637234.97,
+        "variancePct": -29.2,
         "totalBudget": -1564050.0
       },
       "departments": [
@@ -804,37 +797,37 @@
         },
         {
           "name": "Executive",
-          "ytdActual": 247145.51,
-          "ytdBudget": 406230.0,
-          "variancePct": -39.2,
+          "ytdActual": 368387.64,
+          "ytdBudget": 507800.0,
+          "variancePct": -27.5,
           "totalBudget": 1217300.0
         },
         {
           "name": "Maintenance",
-          "ytdActual": 383704.05,
-          "ytdBudget": 550766.72,
-          "variancePct": -30.3,
+          "ytdActual": 586666.57,
+          "ytdBudget": 676483.4,
+          "variancePct": -13.3,
           "totalBudget": 1676300.0
         },
         {
           "name": "Operations",
-          "ytdActual": 115206.96,
-          "ytdBudget": 184616.68,
-          "variancePct": -37.6,
+          "ytdActual": 115476.47,
+          "ytdBudget": 190533.35,
+          "variancePct": -39.4,
           "totalBudget": 714800.0
         },
         {
           "name": "Retiree",
-          "ytdActual": 33147.74,
-          "ytdBudget": 70967.0,
-          "variancePct": -53.3,
+          "ytdActual": 64274.12,
+          "ytdBudget": 88708.0,
+          "variancePct": -27.5,
           "totalBudget": 212900.0
         },
         {
           "name": "Projects",
           "ytdActual": 86944.05,
-          "ytdBudget": 173749.4,
-          "variancePct": -50.0,
+          "ytdBudget": 222058.85,
+          "variancePct": -60.8,
           "totalBudget": 1880000.0
         }
       ]
@@ -845,52 +838,52 @@
         "categories": [
           {
             "name": "Grant Revenue",
-            "ytdActual": 507.44,
+            "ytdActual": 563.82,
             "ytdBudget": 0.0,
             "variancePct": "unbudgeted",
             "totalBudget": 0.0
           },
           {
             "name": "Rev from EJ",
-            "ytdActual": 803273.37,
-            "ytdBudget": 1489500.0,
-            "variancePct": -46.1,
+            "ytdActual": 1204911.91,
+            "ytdBudget": 1861875.0,
+            "variancePct": -35.3,
             "totalBudget": 4468500.0
           },
           {
             "name": "Rev from LB",
-            "ytdActual": 244145.43,
-            "ytdBudget": 403933.32,
-            "variancePct": -39.6,
+            "ytdActual": 366226.64,
+            "ytdBudget": 504916.65,
+            "variancePct": -27.5,
             "totalBudget": 1211800.0
           },
           {
             "name": "Rev from OL",
-            "ytdActual": 1879892.81,
-            "ytdBudget": 3265833.32,
-            "variancePct": -42.4,
+            "ytdActual": 2813767.46,
+            "ytdBudget": 4082291.65,
+            "variancePct": -31.1,
             "totalBudget": 9797500.0
           },
           {
             "name": "Interest Income",
-            "ytdActual": 9014.13,
-            "ytdBudget": 15333.32,
-            "variancePct": -41.2,
+            "ytdActual": 13070.91,
+            "ytdBudget": 19166.65,
+            "variancePct": -31.8,
             "totalBudget": 46000.0
           },
           {
             "name": "Misc Revenue",
-            "ytdActual": 56036.88,
-            "ytdBudget": 66029.65,
-            "variancePct": -15.1,
+            "ytdActual": 69129.48,
+            "ytdBudget": 76793.68,
+            "variancePct": -10.0,
             "totalBudget": 356400.0
           }
         ],
         "total": {
           "name": "Total Revenue",
-          "ytdActual": 2992870.06,
-          "ytdBudget": 5240629.61,
-          "variancePct": -42.9,
+          "ytdActual": 4467670.22,
+          "ytdBudget": 6545043.63,
+          "variancePct": -31.7,
           "totalBudget": 15880200.0
         }
       },
@@ -899,51 +892,51 @@
           "categories": [
             {
               "name": "Personnel Services",
-              "ytdActual": 1867655.77,
-              "ytdBudget": 3396067.0,
-              "variancePct": -45.0,
+              "ytdActual": 3053590.41,
+              "ytdBudget": 4240583.0,
+              "variancePct": -28.0,
               "totalBudget": 10152200.0
             },
             {
               "name": "Training",
-              "ytdActual": 13996.64,
-              "ytdBudget": 99213.93,
-              "variancePct": -85.9,
+              "ytdActual": 19901.17,
+              "ytdBudget": 123620.32,
+              "variancePct": -83.9,
               "totalBudget": 316900.0
             },
             {
               "name": "Professional Svcs",
-              "ytdActual": 55609.97,
-              "ytdBudget": 115000.0,
-              "variancePct": -51.6,
+              "ytdActual": 150473.91,
+              "ytdBudget": 150000.0,
+              "variancePct": 0.3,
               "totalBudget": 290000.0
             },
             {
               "name": "Contractuals",
-              "ytdActual": 1245252.31,
-              "ytdBudget": 1447528.53,
-              "variancePct": -14.0,
+              "ytdActual": 1398302.19,
+              "ytdBudget": 1619099.91,
+              "variancePct": -13.6,
               "totalBudget": 4193700.0
             },
             {
               "name": "Materials & Supplies",
-              "ytdActual": 83501.69,
-              "ytdBudget": 172750.0,
-              "variancePct": -51.7,
+              "ytdActual": 101373.36,
+              "ytdBudget": 191825.0,
+              "variancePct": -47.2,
               "totalBudget": 329600.0
             },
             {
               "name": "Equipments",
-              "ytdActual": 52655.09,
+              "ytdActual": 78585.64,
               "ytdBudget": 185000.0,
-              "variancePct": -71.5,
+              "variancePct": -57.5,
               "totalBudget": 185000.0
             },
             {
               "name": "Other Charges",
-              "ytdActual": 12573.87,
-              "ytdBudget": 3200.0,
-              "variancePct": 292.9,
+              "ytdActual": 12993.58,
+              "ytdBudget": 3925.0,
+              "variancePct": 231.0,
               "totalBudget": 10500.0
             },
             {
@@ -956,9 +949,9 @@
           ],
           "total": {
             "name": "Total O&M",
-            "ytdActual": 3331245.34,
-            "ytdBudget": 5418759.46,
-            "variancePct": -38.5,
+            "ytdActual": 4815220.26,
+            "ytdBudget": 6514053.23,
+            "variancePct": -26.1,
             "totalBudget": 15477900.0
           }
         },
@@ -966,14 +959,14 @@
           "categories": [
             {
               "name": "Projects",
-              "ytdActual": 1178.76,
+              "ytdActual": 13743.35,
               "ytdBudget": 0.0,
               "variancePct": "unbudgeted",
               "totalBudget": 0.0
             }
           ],
           "total": {
-            "ytdActual": 1178.76,
+            "ytdActual": 13743.35,
             "ytdBudget": 0.0,
             "variancePct": "unbudgeted",
             "totalBudget": 0.0
@@ -981,9 +974,9 @@
         },
         "grandTotal": {
           "name": "Total Expenses",
-          "ytdActual": 3332424.1,
-          "ytdBudget": 5418759.46,
-          "variancePct": -38.5,
+          "ytdActual": 4828963.61,
+          "ytdBudget": 6514053.23,
+          "variancePct": -25.9,
           "totalBudget": 15477900.0
         }
       },
@@ -996,78 +989,78 @@
       },
       "netChange": {
         "name": "Net Change in Fund Balance",
-        "ytdActual": -454554.04,
-        "ytdBudget": -178129.85,
-        "variancePct": 155.2,
+        "ytdActual": -476293.39,
+        "ytdBudget": 30990.4,
+        "variancePct": -1636.9,
         "totalBudget": 402300.0
       },
       "departments": [
         {
           "name": "Executive",
-          "ytdActual": 1138101.38,
-          "ytdBudget": 1626629.98,
-          "variancePct": -30.0,
+          "ytdActual": 1553801.42,
+          "ytdBudget": 1839772.46,
+          "variancePct": -15.5,
           "totalBudget": 4821500.0
         },
         {
           "name": "Commissioner",
-          "ytdActual": 55245.53,
-          "ytdBudget": 94958.36,
-          "variancePct": -41.8,
+          "ytdActual": 120505.6,
+          "ytdBudget": 107291.7,
+          "variancePct": 12.3,
           "totalBudget": 330500.0
         },
         {
           "name": "Finance",
-          "ytdActual": 514670.36,
-          "ytdBudget": 749599.96,
-          "variancePct": -31.3,
+          "ytdActual": 762964.09,
+          "ytdBudget": 952999.95,
+          "variancePct": -19.9,
           "totalBudget": 2218300.0
         },
         {
           "name": "Human Resource",
-          "ytdActual": 346440.28,
-          "ytdBudget": 575230.0,
-          "variancePct": -39.8,
+          "ytdActual": 475477.78,
+          "ytdBudget": 687735.0,
+          "variancePct": -30.9,
           "totalBudget": 1480000.0
         },
         {
           "name": "Information Technology",
-          "ytdActual": 516288.52,
-          "ytdBudget": 863490.88,
-          "variancePct": -40.2,
+          "ytdActual": 685476.56,
+          "ytdBudget": 1023479.52,
+          "variancePct": -33.0,
           "totalBudget": 2146900.0
         },
         {
           "name": "Police",
-          "ytdActual": 41380.73,
-          "ytdBudget": 196233.32,
-          "variancePct": -78.9,
+          "ytdActual": 84498.15,
+          "ytdBudget": 245291.65,
+          "variancePct": -65.6,
           "totalBudget": 588700.0
         },
         {
           "name": "Engineering",
-          "ytdActual": 569522.02,
-          "ytdBudget": 1063149.96,
-          "variancePct": -46.4,
+          "ytdActual": 879535.47,
+          "ytdBudget": 1345649.95,
+          "variancePct": -34.6,
           "totalBudget": 3143600.0
         },
         {
           "name": "Maintenance",
-          "ytdActual": 117013.24,
-          "ytdBudget": 191100.0,
-          "variancePct": -38.8,
+          "ytdActual": 184452.03,
+          "ytdBudget": 238875.0,
+          "variancePct": -22.8,
           "totalBudget": 573300.0
         },
         {
           "name": "Retiree",
-          "ytdActual": 32583.28,
-          "ytdBudget": 58367.0,
-          "variancePct": -44.2,
+          "ytdActual": 68509.16,
+          "ytdBudget": 72958.0,
+          "variancePct": -6.1,
           "totalBudget": 175100.0
         },
         {
           "name": "Projects",
-          "ytdActual": 1178.76,
+          "ytdActual": 13743.35,
           "ytdBudget": 0.0,
           "variancePct": "unbudgeted",
           "totalBudget": 0.0

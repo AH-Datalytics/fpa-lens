@@ -1,31 +1,31 @@
 {
-  "asOf": "November 2026",
-  "source": "staffing_2026-11.xlsx",
+  "asOf": "December 2026",
+  "source": "staffing_2026-12.xlsx",
   "headcount": {
-    "total": 309,
-    "filled": 266,
-    "vacancies": 43
+    "total": 318,
+    "filled": 265,
+    "vacancies": 53
   },
   "departments": {
     "Maintenance": {
-      "filled": 135,
-      "vacant": 9,
-      "total": 144
+      "filled": 136,
+      "vacant": 22,
+      "total": 158
     },
     "Operations": {
       "filled": 25,
-      "vacant": 2,
-      "total": 27
+      "vacant": 3,
+      "total": 28
     },
     "Engineering": {
       "filled": 13,
-      "vacant": 3,
-      "total": 16
+      "vacant": 4,
+      "total": 17
     },
     "Police": {
-      "filled": 54,
-      "vacant": 23,
-      "total": 77
+      "filled": 52,
+      "vacant": 19,
+      "total": 71
     },
     "Executive": {
       "filled": 12,
@@ -34,8 +34,8 @@
     },
     "Finance": {
       "filled": 14,
-      "vacant": 3,
-      "total": 17
+      "vacant": 2,
+      "total": 16
     },
     "Human Resources": {
       "filled": 7,

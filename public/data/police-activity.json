@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-06T13:08:59+00:00",
-  "source": "police-activity_2026-10.xlsx",
-  "sourceModified": "2026-11-05T17:51:53Z",
-  "latestMonth": "2026-10",
+  "generatedAt": "2026-12-08T13:09:19+00:00",
+  "source": "police-activity_2026-11.xlsx",
+  "sourceModified": "2026-12-07T13:59:57Z",
+  "latestMonth": "2026-11",
   "fiscalYearStartMonth": 7,
   "fields": [
     {
@@ -904,6 +904,59 @@
           "neighborhoodPatrol": 270,
           "trafficControl": 24,
           "fpaEscorts": 10
+        }
+      }
+    },
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "source": "police-activity_2026-11.xlsx",
+      "total": 10514,
+      "agency": {
+        "gateChecks": 2757,
+        "pumpStationChecks": 2252,
+        "riverBattureChecks": 324,
+        "polderChecks": 1775,
+        "gaugeReadings": 123,
+        "bayouBienvenueChecks": 132,
+        "leveeInspections": 33,
+        "shelterChecks": 682,
+        "marinaChecks": 894,
+        "facilityChecks": 498,
+        "neighborhoodPatrol": 1033,
+        "trafficControl": 6,
+        "fpaEscorts": 5
+      },
+      "districts": {
+        "EJLDPD": {
+          "gateChecks": 1767,
+          "pumpStationChecks": 1923,
+          "riverBattureChecks": 324,
+          "polderChecks": 1769,
+          "gaugeReadings": 0,
+          "bayouBienvenueChecks": 0,
+          "leveeInspections": 0,
+          "shelterChecks": 148,
+          "marinaChecks": 825,
+          "facilityChecks": 314,
+          "neighborhoodPatrol": 745,
+          "trafficControl": 0,
+          "fpaEscorts": 0
+        },
+        "OLDPD": {
+          "gateChecks": 990,
+          "pumpStationChecks": 329,
+          "riverBattureChecks": 0,
+          "polderChecks": 6,
+          "gaugeReadings": 123,
+          "bayouBienvenueChecks": 132,
+          "leveeInspections": 33,
+          "shelterChecks": 534,
+          "marinaChecks": 69,
+          "facilityChecks": 184,
+          "neighborhoodPatrol": 288,
+          "trafficControl": 6,
+          "fpaEscorts": 5
         }
       }
     }

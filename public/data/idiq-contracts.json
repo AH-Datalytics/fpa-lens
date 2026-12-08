@@ -870,6 +870,26 @@
               "utilizationPct": 3
             }
           ]
+        },
+        {
+          "service": "Uncategorized",
+          "contractCount": 1,
+          "totalMaximum": 0.0,
+          "totalUtilized": 0,
+          "utilizationPct": 0,
+          "contracts": [
+            {
+              "number": "NEW TASK ORDERS  \u2014  fill in a row below. Pick the Project Number from the list; Task Order Maximum and Cost to Date fill in from Actives.",
+              "consultant": "",
+              "contractDate": null,
+              "endDate": null,
+              "maximum": 0.0,
+              "remaining": 0.0,
+              "taskOrders": [],
+              "utilized": 0,
+              "utilizationPct": 0
+            }
+          ]
         }
       ]
     },
@@ -933,7 +953,7 @@
                   "projectNumber": "E2430015",
                   "leveeDistrict": "EJLD",
                   "maximum": 31070.0,
-                  "costToDate": 22851.879999999997,
+                  "costToDate": 25431.879999999997,
                   "startDate": "2026-05-26",
                   "endDate": "2027-02-03"
                 }
@@ -970,7 +990,7 @@
           "service": "MEP Services",
           "contractCount": 3,
           "totalMaximum": 1500000.0,
-          "totalUtilized": 10349.0,
+          "totalUtilized": 19734.5,
           "utilizationPct": 1,
           "contracts": [
             {
@@ -1002,7 +1022,7 @@
               "contractDate": "2025-01-16",
               "endDate": "2028-01-16",
               "maximum": 500000.0,
-              "remaining": 497263.5,
+              "remaining": 487878.0,
               "taskOrders": [
                 {
                   "number": "01",
@@ -1022,13 +1042,13 @@
                   "projectNumber": "E3000042",
                   "leveeDistrict": "EJLD",
                   "maximum": 18000.0,
-                  "costToDate": 2736.5,
+                  "costToDate": 12122.0,
                   "startDate": "2026-08-18",
                   "endDate": "2026-12-31"
                 }
               ],
-              "utilized": 2736.5,
-              "utilizationPct": 1
+              "utilized": 12122.0,
+              "utilizationPct": 2
             },
             {
               "number": "38-03",
@@ -1081,8 +1101,8 @@
           "service": "Surveying Services",
           "contractCount": 4,
           "totalMaximum": 2000000.0,
-          "totalUtilized": 124730.46000000002,
-          "utilizationPct": 6,
+          "totalUtilized": 202014.02000000002,
+          "utilizationPct": 10,
           "contracts": [
             {
               "number": "39-01",
@@ -1170,7 +1190,7 @@
               "contractDate": "2026-01-07",
               "endDate": "2029-01-07",
               "maximum": 500000.0,
-              "remaining": 500000.0,
+              "remaining": 422716.44,
               "taskOrders": [
                 {
                   "number": "01",
@@ -1179,13 +1199,13 @@
                   "projectNumber": "L2820073",
                   "leveeDistrict": "LBBLD",
                   "maximum": 77283.56,
-                  "costToDate": 0.0,
+                  "costToDate": 77283.56,
                   "startDate": "2026-08-03",
                   "endDate": "2026-10-09"
                 }
               ],
-              "utilized": 0,
-              "utilizationPct": 0
+              "utilized": 77283.56,
+              "utilizationPct": 15
             }
           ]
         },
@@ -1193,7 +1213,7 @@
           "service": "Civil Engineering",
           "contractCount": 10,
           "totalMaximum": 9100000.0,
-          "totalUtilized": 167289.84000000008,
+          "totalUtilized": 188741.44000000006,
           "utilizationPct": 2,
           "contracts": [
             {
@@ -1256,7 +1276,7 @@
                   "projectNumber": "A1000011",
                   "leveeDistrict": "FPA",
                   "maximum": 24421.98,
-                  "costToDate": 1178.76,
+                  "costToDate": 13743.35,
                   "startDate": "2026-09-04",
                   "endDate": "2027-06-30"
                 },
@@ -1266,10 +1286,21 @@
                   "description": "Seawall Step Above Water Rehab Phase 1",
                   "projectNumber": "O2780872",
                   "leveeDistrict": "OLD",
-                  "maximum": 44000.0,
-                  "costToDate": 0.0,
+                  "maximum": 43489.06,
+                  "costToDate": 24427.62,
                   "startDate": "2026-09-21",
                   "endDate": "2026-12-31"
+                },
+                {
+                  "number": "05",
+                  "status": "Active",
+                  "description": "Seabrook Dolphin and Walkway Rehab",
+                  "projectNumber": "O8120422",
+                  "leveeDistrict": "OLD",
+                  "maximum": 100347.0,
+                  "costToDate": 0.0,
+                  "startDate": "2026-11-05",
+                  "endDate": "2027-06-30"
                 }
               ],
               "utilized": 0,
@@ -1304,6 +1335,17 @@
                   "costToDate": 0.0,
                   "startDate": "2026-11-02",
                   "endDate": "2027-12-31"
+                },
+                {
+                  "number": "03",
+                  "status": "Active",
+                  "description": "Generator Stand",
+                  "projectNumber": "O3000252",
+                  "leveeDistrict": "OLD",
+                  "maximum": 34630.47,
+                  "costToDate": 0.0,
+                  "startDate": "2026-11-23",
+                  "endDate": "2027-11-22"
                 }
               ],
               "utilized": 0,
@@ -1315,7 +1357,7 @@
               "contractDate": "2025-09-16",
               "endDate": "2028-09-16",
               "maximum": 1000000.0,
-              "remaining": 1000000.0,
+              "remaining": 984490.0,
               "taskOrders": [
                 {
                   "number": "01",
@@ -1324,7 +1366,7 @@
                   "projectNumber": "O2150172",
                   "leveeDistrict": "OLD",
                   "maximum": 86944.0,
-                  "costToDate": 82339.0,
+                  "costToDate": 83274.0,
                   "startDate": "2026-02-23",
                   "endDate": "2026-07-03"
                 },
@@ -1334,8 +1376,8 @@
                   "description": "London Avenue Canal Erosion Construction Admin",
                   "projectNumber": "O2150177",
                   "leveeDistrict": "OLD",
-                  "maximum": 90000.0,
-                  "costToDate": 0.0,
+                  "maximum": 89460.0,
+                  "costToDate": 9999.0,
                   "startDate": "2026-09-01",
                   "endDate": "2027-06-30"
                 },
@@ -1346,13 +1388,13 @@
                   "projectNumber": "O2150178",
                   "leveeDistrict": "OLD",
                   "maximum": 169200.0,
-                  "costToDate": 0.0,
+                  "costToDate": 15510.0,
                   "startDate": "2026-10-01",
                   "endDate": "2027-06-30"
                 }
               ],
-              "utilized": 0,
-              "utilizationPct": 0
+              "utilized": 15510.0,
+              "utilizationPct": 2
             },
             {
               "number": "40-05",
@@ -1416,7 +1458,7 @@
               "contractDate": "2025-10-14",
               "endDate": "2028-10-14",
               "maximum": 1000000.0,
-              "remaining": 985035.95,
+              "remaining": 979094.35,
               "taskOrders": [
                 {
                   "number": "02",
@@ -1425,13 +1467,13 @@
                   "projectNumber": "O3000262",
                   "leveeDistrict": "OLD",
                   "maximum": 22005.95,
-                  "costToDate": 14964.05,
+                  "costToDate": 20905.65,
                   "startDate": "2026-07-08",
                   "endDate": "2026-12-25"
                 }
               ],
-              "utilized": 14964.050000000047,
-              "utilizationPct": 1
+              "utilized": 20905.650000000023,
+              "utilizationPct": 2
             },
             {
               "number": "40-09",
@@ -1491,17 +1533,37 @@
               "utilizationPct": 9
             }
           ]
+        },
+        {
+          "service": "Uncategorized",
+          "contractCount": 1,
+          "totalMaximum": 0.0,
+          "totalUtilized": 0,
+          "utilizationPct": 0,
+          "contracts": [
+            {
+              "number": "NEW TASK ORDERS  \u2014  fill in a row below. Pick the Project Number from the list; Task Order Maximum and Cost to Date fill in from Actives.",
+              "consultant": "",
+              "contractDate": null,
+              "endDate": null,
+              "maximum": 0.0,
+              "remaining": 0.0,
+              "taskOrders": [],
+              "utilized": 0,
+              "utilizationPct": 0
+            }
+          ]
         }
       ]
     }
   ],
   "summary": {
-    "totalContracts": 37,
+    "totalContracts": 39,
     "totalMaxValue": 27000000.0,
-    "totalUtilized": 4728072.3,
-    "activeTaskOrders": 45,
+    "totalUtilized": 4836192.96,
+    "activeTaskOrders": 47,
     "completedTaskOrders": 44,
-    "serviceTypes": 6,
-    "firms": 30
+    "serviceTypes": 7,
+    "firms": 31
   }
 }

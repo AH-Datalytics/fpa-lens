@@ -8,6 +8,62 @@
   "warnings": [],
   "reaches": [
     {
+      "zone": "Lakefront & Outfall Canals",
+      "reach": "Lakefront",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "Lakefront & Outfall Canals",
+      "reach": "Outfall Canals (17th Street, Orleans, Bayou St. John, London)",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "Lakefront & Outfall Canals",
+      "reach": "IHNC West",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "Lakefront & Outfall Canals",
+      "reach": "IHNC East (E-13 to N-01)",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "Florida Ave",
+      "reach": "Florida Ave",
+      "cycle1Pct": 0.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "IHNC East",
+      "reach": "IHNC East (E-01 to MRL)",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
+      "zone": "MRL",
+      "reach": "IHNC East to the St. Bernard Parish Line",
+      "cycle1Pct": 1.0,
+      "cycle2Pct": null,
+      "c1CompletedOn": null,
+      "c2CompletedOn": null
+    },
+    {
       "zone": "EJ Lakefront Reach 1-5",
       "reach": "St. Charles/Jeff Parish line to 17th St. Canal on EJ side",
       "cycle1Pct": 0.25,
