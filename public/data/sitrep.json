@@ -1,6 +1,6 @@
 {
-  "reportMonth": "November 2026",
-  "executiveSummary": "The Authority remains operationally ready, with all readiness categories Green and no identified threats to overall system integrity. Q3 inspections are complete, Q4 inspections are underway, all PCCP stations and complex structures remain mission ready, and routine maintenance continues without operational impacts. The FY26 financial audit was completed with no findings, and October safety performance included no recordable accidents or serious injuries.",
+  "reportMonth": "December 2026",
+  "executiveSummary": "The Authority remains operationally ready, with all readiness categories Green and no identified threats to overall system integrity. The 2026 hurricane season has concluded, and operations are transitioning into winter maintenance activities while maintaining system readiness. Infrastructure and project delivery continue to advance, with priority construction, design, and repair efforts progressing across the system, while financial and organizational capacity remain major leadership priorities with FY28 budget development underway.",
   "readiness": {
     "infrastructure": "Green",
     "staffing": "Green",
@@ -8,16 +8,16 @@
     "media": "Green"
   },
   "permits": {
-    "issued": 15,
-    "period": "October 2026",
+    "issued": 21,
+    "period": "November 2026",
     "type": "Levee Safety"
   },
   "safety": {
-    "incidents": 7,
+    "incidents": 1,
     "accidents": 0
   },
   "staffing": {
-    "vacancies": 41,
+    "vacancies": null,
     "classifiedHeadcount": null,
     "unclassifiedHeadcount": null
   },
@@ -26,17 +26,17 @@
     "Hurricane floodgate maintenance is complete; river floodgate maintenance and Q4 valve exercises are progressing.",
     "Field safety checks, required training, facility preparation, and seasonal readiness activities continue during hurricane season.",
     "Facility repairs, warehouse system maintenance, and support infrastructure improvements remain ongoing.",
-    "Turf maintenance is slightly behind due to recent rain but catching up as weather conditions improve; no readiness impacts reported."
+    "Levee turf maintenance is on track for the first month of the winter maintenance cycle."
   ],
   "projects": [
     {
       "name": "Foreshore Erosion Repair",
-      "status": "Bid openings occurred on 10/29/26. Lowest Bid was $53,254,217. USACE project award / contract execution ongoing.",
-      "phase": "In Bidding"
+      "status": "USACE project award / contract execution ongoing.",
+      "phase": "Pre-Award"
     },
     {
       "name": "LPV Access Bridge",
-      "status": "Construction has begun. Construction progressing and on schedule.",
+      "status": "Construction is progressing and on schedule.",
       "phase": "In Progress"
     },
     {
@@ -51,17 +51,17 @@
     },
     {
       "name": "London Avenue Canal Erosion Mitigation (Phase 1)",
-      "status": "Full NTP issued on 10/12/26 with an expected start of activities within the canal around 11/1/26.",
+      "status": "Construction underway.",
       "phase": "In Progress"
     },
     {
       "name": "40 Arpent Sheet Pile Rehabilitation (Phase 2)",
-      "status": "60% design submittal currently under review by Engineering.",
+      "status": "60% design review completed; comments forwarded to the designer of record.",
       "phase": "In Design"
     },
     {
       "name": "Franklin Herbicide Vehicle Containment",
-      "status": "Construction is 95% complete.",
+      "status": "Construction is complete. Contract closeout ongoing.",
       "phase": "In Progress"
     },
     {
@@ -71,23 +71,28 @@
     },
     {
       "name": "Franklin Facility Access Improvements",
-      "status": "60% Design submittal reviewed by Engineering. Plans are currently being reviewed by other FPA stakeholders.",
+      "status": "60% design reviewed by Engineering and other stakeholders; comments will be incorporated into the next design submittal.",
       "phase": "In Design"
     },
     {
+      "name": "Franklin Facility Recovery",
+      "status": "Secondary structural inspection completed with no significant findings. Coordination with the insurance consultant is scheduled for December 8 to determine the repair design path.",
+      "phase": "Pre-Award"
+    },
+    {
       "name": "Tropical Storm Arthur – Franklin Facility Damage",
-      "status": "Demolition work has been completed. Secondary structural inspection completed (awaiting results). Final repair design scope being determined.",
-      "phase": "In Design"
+      "status": "Demolition work has been completed. Secondary structural inspection completed (no significant findings). Engineering will be meeting with insurance consultant on 12/8/26 to determine path forward for repair design.",
+      "phase": "Pre-Award"
     }
   ],
   "inspections": {
     "cpra": {
       "status": "on-track",
-      "note": "Q3 field inspections complete and under Engineering review; Q4 field inspections underway"
+      "note": "Q3 field inspections complete and submitted to CPRA; Q4 field inspections underway"
     },
     "usace": {
-      "status": "complete",
-      "note": "FPA submitted its portion to CPRA on 10/17/2026; CPRA subsequently submitted the entire report to USACE on 11/02/2026"
+      "status": "not-reported",
+      "note": null
     },
     "valves": {
       "status": "on-track",
@@ -111,9 +116,14 @@
       "issued": 15,
       "period": "October 2026",
       "type": "Levee Safety"
+    },
+    {
+      "issued": 21,
+      "period": "November 2026",
+      "type": "Levee Safety"
     }
   ],
-  "source": "sitrep_2026-11.pdf",
-  "sourceModified": "2026-11-09T18:49:30Z",
+  "source": "sitrep_2026-12.pdf",
+  "sourceModified": "2026-12-08T14:53:58Z",
   "generatedFrom": "Claude claude-sonnet-4-6"
 }
