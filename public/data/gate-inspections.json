@@ -1,8 +1,29 @@
 {
   "source": "gate-inspections.xlsx",
-  "sourceModified": null,
-  "latestWeekEnding": null,
-  "riverGates": null,
-  "weeks": [],
+  "sourceModified": "2026-12-14T14:46:15Z",
+  "latestWeekEnding": "2026-12-10",
+  "riverGates": {
+    "periodStart": "2026-10-01",
+    "periodEnd": "2026-12-31",
+    "completed": 42,
+    "weeksReported": 3
+  },
+  "weeks": [
+    {
+      "weekEnding": "2026-11-12",
+      "gatesInspected": 3,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-11-26",
+      "gatesInspected": 29,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-12-10",
+      "gatesInspected": 10,
+      "valvesExercised": null
+    }
+  ],
   "warnings": []
 }
