@@ -9,7 +9,7 @@
  * ratio is bucketed as GREEN >= 90, AMBER >= 80, RED < 80.
  */
 
-import { readinessMetrics } from "@/data/siteData";
+import { readinessMetrics, currentRiverGates } from "@/data/siteData";
 import { grassCuttingData } from "@/data/grassCutting";
 import { computeSystemTurfRollup, type AnyZone } from "@/lib/turfMaintenance";
 
@@ -88,7 +88,7 @@ export function computeReadinessRollups(asOfDate?: string): ReadinessRollups {
   // was completed (so the rollup still counts this as a healthy signal).
   // Graded on the weekly inspection log's date when it has reported a week
   // (rg.dataAsOf, set by applyGateInspections), else on the SITREP date.
-  const rg = readinessMetrics.riverGateInspections;
+  const rg = currentRiverGates();
   const rgAsOf = rg.dataAsOf ? new Date(rg.dataAsOf + "T00:00:00") : asOf;
   const rgStart = new Date(rg.periodStart + "T00:00:00");
   const rgEnd = new Date(rg.periodEnd + "T00:00:00");

@@ -306,6 +306,7 @@ def grid_output(paths, hits, warnings):
         warnings.append(
             f"latest reported week {latest.isoformat()} is outside the river gate cycle; no cycle total published"
         )
+        out["cycles"] = cycles_of(hits)
         return out
     completed = len({g for _, g in in_cycle})
     if completed > RIVER_GATE_TOTAL:
@@ -318,6 +319,27 @@ def grid_output(paths, hits, warnings):
         "completed": completed,
         "weeksReported": len({w for w, _ in in_cycle}),
     }
+    out["cycles"] = cycles_of(hits)
+    return out
+
+
+def cycles_of(hits):
+    """One entry per calendar-year cycle in the data, oldest first, so the site
+    can show the current year's count and last year's as the prior cycle
+    (it picks the year from today's date; nothing is rolled by hand)."""
+    by_cycle = {}
+    for w, g in hits:
+        by_cycle.setdefault(cycle_for(w), []).append((w, g))
+    out = []
+    for (start, end), cyc in sorted(by_cycle.items()):
+        out.append({
+            "year": start.year,
+            "periodStart": start.isoformat(),
+            "periodEnd": end.isoformat(),
+            "completed": len({g for _, g in cyc}),
+            "weeksReported": len({w for w, _ in cyc}),
+            "latestWeekEnding": max(w for w, _ in cyc).isoformat(),
+        })
     return out
 
 

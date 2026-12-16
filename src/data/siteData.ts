@@ -283,16 +283,18 @@ export const readinessMetrics = {
   // "FPA Lens Gate and Valve Testing" workbook, Apr 2026) until Dec 16 2026,
   // when Engineering's workbooks showed inspections spread through the year
   // (Apr-Jun, Sep, Oct-Dec) and Ben chose to count the whole year.
-  // ROLL periodStart/periodEnd/lastCycle* each January, or the new year's
-  // workbook count is ignored (applyGateInspections matches the period).
+  // The period and last-cycle fields below are only the baseline: the year
+  // comes from today's date and the counts from gate-inspections.json
+  // (currentRiverGates() / applyGateInspections), so January rolls itself.
   riverGateInspections: {
     total: 84,
     completed: 0,
     percentComplete: 0,
     periodStart: "2026-01-01",
     periodEnd: "2026-12-31",
-    lastCycleCompleted: true,
+    lastCycleCompleted: true as boolean | undefined,
     lastCycleLabel: "2025",
+    lastCycleCount: undefined as number | undefined,
     monthlyRate: 7,
     mandate: "USACE O&M Manual",
     source: "Engineering inspection workbooks; last cycle (2025) completed",
@@ -960,7 +962,12 @@ applySitrep(sitrepDigest, {
 // Inspections -> public/data/gate-inspections.json) is the system of record for
 // river gate counts for the calendar-year cycle; the SITREP does not report them.
 // No-op until a week is reported for the cycle configured above.
-applyGateInspections(readinessMetrics.riverGateInspections, gateInspectionsJson);
+const RIVER_GATE_BASE = { ...readinessMetrics.riverGateInspections };
+/** River gate metrics for `today` (fresh object; call at render time). */
+export function currentRiverGates(today: Date = new Date()) {
+  return applyGateInspections({ ...RIVER_GATE_BASE }, gateInspectionsJson, today);
+}
+readinessMetrics.riverGateInspections = currentRiverGates();
 
 // ============================================================================
 // STAFFING HEADCOUNT OVERLAY

@@ -60,5 +60,15 @@
       "valvesExercised": null
     }
   ],
-  "warnings": []
+  "warnings": [],
+  "cycles": [
+    {
+      "year": 2026,
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-12-31",
+      "completed": 83,
+      "weeksReported": 10,
+      "latestWeekEnding": "2026-12-10"
+    }
+  ]
 }

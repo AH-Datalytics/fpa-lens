@@ -30,6 +30,7 @@ import {
   readinessMetrics,
   kpiMetrics,
   formatMonthLabel,
+  currentRiverGates,
 } from "@/data/siteData";
 import { grassCuttingData } from "@/data/grassCutting";
 import { computeSystemTurfRollup, type AnyZone } from "@/lib/turfMaintenance";
@@ -260,13 +261,18 @@ export default function OurSystemPage() {
   //
   // Once Engineering's weekly inspection log reports a week, rg.dataAsOf is
   // that week and grading keys to it instead (the log runs ahead of the SITREP).
-  const rg = readinessMetrics.riverGateInspections;
+  const rg = currentRiverGates(today);
   const rgAsOf = rg.dataAsOf ? new Date(rg.dataAsOf + "T00:00:00") : asOf;
   const rgStart = new Date(rg.periodStart + "T00:00:00");
   const rgEnd = new Date(rg.periodEnd + "T00:00:00");
   const rgInSeason = rgAsOf >= rgStart && rgAsOf <= rgEnd;
   const rgSeasonOpenAwaitingData = !rgInSeason && today >= rgStart && today <= rgEnd;
   const rgPriorCycleComplete = !rgInSeason && rg.lastCycleCompleted === true;
+  const rgLastCycleText = rg.lastCycleCompleted
+    ? `All ${rg.total} gates were inspected last cycle (${rg.lastCycleLabel}).`
+    : rg.lastCycleCount != null
+      ? `Last cycle (${rg.lastCycleLabel}): ${rg.lastCycleCount} of ${rg.total} gates inspected.`
+      : "";
   const rgExpected = rgInSeason
     ? expectedFromRate(rg.monthlyRate, rgStart, rgAsOf, rg.total)
     : 0;
@@ -510,7 +516,7 @@ export default function OurSystemPage() {
                     rgInSeason
                       ? `${rg.completed} of ${rg.total} gates`
                       : rgSeasonOpenAwaitingData
-                        ? `The inspection year opened Jan 1; first count arrives with Engineering's weekly inspection log. All ${rg.total} gates were inspected last cycle (${rg.lastCycleLabel}).`
+                        ? `The inspection year opened Jan 1; first count arrives with Engineering's inspection workbooks.${rgLastCycleText ? ` ${rgLastCycleText}` : ""}`
                         : rgPriorCycleComplete
                           ? `All ${rg.total} gates inspected last cycle (${rg.lastCycleLabel})`
                           : `${rg.completed} of ${rg.total} gates`
