@@ -278,22 +278,24 @@ export const readinessMetrics = {
     mandate: "USACE O&M Manual",
     source: "May 2026 SITREP",
   },
-  // River gate annual inspections: 84 gates, tested Oct 1 through Dec 31
-  // (3-month window), 28/month. Per Jeff's "FPA Lens Gate and Valve Testing"
-  // workbook, Apr 2026 update (revised from earlier Jun-Dec window).
-  // Outside the inspection window, the card reflects whether the previous
-  // year's cycle was completed — currently true for Oct-Dec 2025.
+  // River gate annual inspections: 84 gates, each inspected once per calendar
+  // year (Jan 1 - Dec 31), paced at 7/month. Was an Oct 1 - Dec 31 window (Jeff's
+  // "FPA Lens Gate and Valve Testing" workbook, Apr 2026) until Dec 16 2026,
+  // when Engineering's workbooks showed inspections spread through the year
+  // (Apr-Jun, Sep, Oct-Dec) and Ben chose to count the whole year.
+  // ROLL periodStart/periodEnd/lastCycle* each January, or the new year's
+  // workbook count is ignored (applyGateInspections matches the period).
   riverGateInspections: {
     total: 84,
     completed: 0,
     percentComplete: 0,
-    periodStart: "2026-10-01",
+    periodStart: "2026-01-01",
     periodEnd: "2026-12-31",
     lastCycleCompleted: true,
-    lastCycleLabel: "Oct-Dec 2025",
-    monthlyRate: 28,
+    lastCycleLabel: "2025",
+    monthlyRate: 7,
     mandate: "USACE O&M Manual",
-    source: "FY26 schedule; last cycle (Oct-Dec 2025) completed",
+    source: "Engineering inspection workbooks; last cycle (2025) completed",
     // Set by applyGateInspections() (bottom of file) to the latest week in
     // Engineering's weekly inspection log. When set, river gates grade on this
     // date instead of the SITREP's dataAsOf.
@@ -956,7 +958,7 @@ applySitrep(sitrepDigest, {
 // ============================================================================
 // Engineering's weekly inspection workbook (SharePoint FPA Lens Data/Engineering/
 // Inspections -> public/data/gate-inspections.json) is the system of record for
-// river gate counts during the Oct-Dec cycle; the SITREP does not report them.
+// river gate counts for the calendar-year cycle; the SITREP does not report them.
 // No-op until a week is reported for the cycle configured above.
 applyGateInspections(readinessMetrics.riverGateInspections, gateInspectionsJson);
 

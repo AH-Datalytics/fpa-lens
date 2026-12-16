@@ -84,7 +84,7 @@ export function computeReadinessRollups(asOfDate?: string): ReadinessRollups {
     active: hgInSeason,
   });
 
-  // River Gates: in-season Oct to Dec. Out of season: GREEN if prior cycle
+  // River Gates: calendar-year cycle (Jan to Dec, since Dec 16 2026). Out of season: GREEN if prior cycle
   // was completed (so the rollup still counts this as a healthy signal).
   // Graded on the weekly inspection log's date when it has reported a week
   // (rg.dataAsOf, set by applyGateInspections), else on the SITREP date.

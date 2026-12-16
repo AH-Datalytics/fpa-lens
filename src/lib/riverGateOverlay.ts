@@ -4,7 +4,7 @@
  * onto readinessMetrics.riverGateInspections.
  *
  * The log only applies to the cycle the card is configured for: a total for
- * a different Oct-Dec cycle (e.g. next year's file before siteData rolls) is
+ * a different cycle (e.g. next year's file before siteData rolls) is
  * ignored rather than graded against the wrong window. With no reported week,
  * the curated baseline stands and the card keeps its "Underway" state.
  *

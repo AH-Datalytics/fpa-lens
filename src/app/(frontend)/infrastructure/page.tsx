@@ -249,9 +249,9 @@ export default function OurSystemPage() {
   const hgRatio = hgExpected > 0 ? (hg.completed / hgExpected) * 100 : 100;
   const hgStatus = statusFromRatio(hgRatio);
 
-  // River gates: in-season Oct 1 to Dec 31. Outside the window, the card
-  // reflects the previous cycle's completion (so in April it reads 100%
-  // GREEN since the Oct-Dec 2025 cycle was completed).
+  // River gates: calendar-year cycle (Jan 1 to Dec 31, since Dec 16 2026).
+  // Outside the window (siteData not yet rolled), the card reflects the
+  // previous cycle's completion.
   //
   // Grading is keyed to the SITREP data date (asOf), the same date the
   // expected-progress math and the home rollup use. Early in the season the
@@ -493,7 +493,7 @@ export default function OurSystemPage() {
                 />
                 <ReadinessCard
                   title="River Floodgate Inspections"
-                  period="Annual &middot; Oct 1 to Dec 31"
+                  period="Annual &middot; Jan 1 to Dec 31"
                   icon={Shield}
                   big={
                     rgInSeason
@@ -510,7 +510,7 @@ export default function OurSystemPage() {
                     rgInSeason
                       ? `${rg.completed} of ${rg.total} gates`
                       : rgSeasonOpenAwaitingData
-                        ? `Inspection season opened Oct 1; first count arrives with Engineering's weekly inspection log. All ${rg.total} gates were inspected last cycle (${rg.lastCycleLabel}).`
+                        ? `The inspection year opened Jan 1; first count arrives with Engineering's weekly inspection log. All ${rg.total} gates were inspected last cycle (${rg.lastCycleLabel}).`
                         : rgPriorCycleComplete
                           ? `All ${rg.total} gates inspected last cycle (${rg.lastCycleLabel})`
                           : `${rg.completed} of ${rg.total} gates`

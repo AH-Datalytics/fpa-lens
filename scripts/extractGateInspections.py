@@ -16,12 +16,12 @@ Reads:  the inspection workbook Engineering keeps in SharePoint
            (EB00, EB01, ...). A gate counts as inspected in a week when its
            "Week N Inspected" cell is filled (normally the inspection date).
            The cycle total is DISTINCT gates inspected, so a gate inspected
-           twice in Oct-Dec counts once.
+           twice in a cycle counts once.
 Writes: public/data/gate-inspections.json
 
 Weekly-log columns are found by header text, not position, so Engineering can
 reorder or relabel them ("River Gates Inspected This Week" and "River Gates Inspected"
-both match). Counts are PER WEEK and are summed over the Oct 1 - Dec 31
+both match). Counts are PER WEEK and are summed over the calendar-year
 river gate cycle the latest week falls in.
 
 PUBLIC REPO: only dates and numeric counts are published. Issues Found,
@@ -45,8 +45,8 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_INPUT = os.path.join(REPO_ROOT, "data/sources/inspections/gate-inspections.xlsx")
 OUTPUT_PATH = os.path.join(REPO_ROOT, "public/data/gate-inspections.json")
 
-# River gates are inspected annually Oct 1 - Dec 31 (Jeff's "FPA Lens Gate and
-# Valve Testing" workbook). Must match riverGateInspections in siteData.ts.
+# 84 river gates, each inspected once per calendar year (cycle_for). Must match
+# riverGateInspections in siteData.ts.
 RIVER_GATE_TOTAL = 84
 
 
@@ -185,8 +185,11 @@ def parse_grid(wb, warnings):
 
 
 def cycle_for(d):
-    """Oct 1 - Dec 31 cycle of the calendar year the week falls in."""
-    return dt.date(d.year, 10, 1), dt.date(d.year, 12, 31)
+    """Calendar-year cycle (Jan 1 - Dec 31) the week falls in. Was Oct 1 -
+    Dec 31 until Dec 16 2026, when Engineering's workbooks showed gates are
+    inspected through the year (Apr-Jun, Sep, Oct-Dec) and Ben chose to count
+    the whole year."""
+    return dt.date(d.year, 1, 1), dt.date(d.year, 12, 31)
 
 
 def main():
@@ -256,7 +259,7 @@ def main():
         out["latestWeekEnding"] = latest.isoformat()
         if not in_cycle:
             warnings.append(
-                f"latest reported week {latest.isoformat()} is outside the Oct 1 - Dec 31 river gate cycle; no cycle total published"
+                f"latest reported week {latest.isoformat()} is outside the river gate cycle; no cycle total published"
             )
         else:
             if completed > RIVER_GATE_TOTAL:
@@ -301,7 +304,7 @@ def grid_output(paths, hits, warnings):
     in_cycle = [(w, g) for w, g in hits if start <= w <= end]
     if not in_cycle:
         warnings.append(
-            f"latest reported week {latest.isoformat()} is outside the Oct 1 - Dec 31 river gate cycle; no cycle total published"
+            f"latest reported week {latest.isoformat()} is outside the river gate cycle; no cycle total published"
         )
         return out
     completed = len({g for _, g in in_cycle})

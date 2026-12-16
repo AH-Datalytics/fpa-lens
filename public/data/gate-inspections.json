@@ -3,10 +3,10 @@
   "sourceModified": "2026-12-16T18:02:46Z",
   "latestWeekEnding": "2026-12-10",
   "riverGates": {
-    "periodStart": "2026-10-01",
+    "periodStart": "2026-01-01",
     "periodEnd": "2026-12-31",
-    "completed": 42,
-    "weeksReported": 3
+    "completed": 83,
+    "weeksReported": 10
   },
   "weeks": [
     {
