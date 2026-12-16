@@ -41,8 +41,8 @@ import { loadLocalEnv } from "./sharepoint/graph.mjs";
 const WIRED = {
   finance: { script: "scripts/extractActualsData.py" },
   idiq: { script: "scripts/extractIdiqData.py" },
-  // Engineering's running weekly river gate / valve log (one workbook, edited
-  // in place; fetch.mjs `anyName`). Cheap and deterministic, so no guard.
+  // Engineering's river gate inspection workbooks (fetch.mjs `anyName` + `all`:
+  // every workbook in the folder, merged). Cheap and deterministic, so no guard.
   inspections: { script: "scripts/extractGateInspections.py" },
   // `all` category (fetch.mjs): every monthly workbook in the folder is passed
   // to the extractor, which rebuilds the month-by-month series.
@@ -127,7 +127,7 @@ for (const key of keys) {
       const fetched = await fetchCategoryAll(key);
       console.log(`  fetched ${fetched.length} file(s), newest ${newest.normalizedName}`);
       inputs = fetched.map((f) => f.dest);
-      detail = `${fetched.length} monthly file(s), newest ${newest.normalizedName}`;
+      detail = `${fetched.length} file(s), newest ${newest.normalizedName}`;
     } else {
       const fetched = await fetchCategory(key);
       console.log(`  fetched ${fetched.name}`);

@@ -75,10 +75,15 @@ describe("police category (flexibleMonth + all)", () => {
 describe("inspections category (anyName)", () => {
   const insp = CATEGORIES.inspections;
 
-  it("accepts any .xlsx name and saves under one canonical name", () => {
+  it("accepts any .xlsx name and keeps each upload under a distinct safe name", () => {
     expect(dateKey("FPA_Lens_Simple_Weekly_Inspections (1).xlsx", insp)).toBe(0);
-    expect(dateKey("gate-inspections.xlsx", insp)).toBe(0);
-    expect(normalizeName("FPA_Lens_Simple_Weekly_Inspections (1).xlsx", insp)).toBe("gate-inspections.xlsx");
+    expect(dateKey("river-gates__ Apr-Jun_2026.xlsx", insp)).toBe(0);
+    expect(normalizeName("river-gates__ Apr-Jun_2026.xlsx", insp)).toBe("gate-inspections__river-gates-apr-jun-2026.xlsx");
+    expect(normalizeName("river-gates_Oct-Dec_2026.xlsx", insp)).toBe("gate-inspections__river-gates-oct-dec-2026.xlsx");
+  });
+
+  it("is a whole-folder category: every workbook is an input", () => {
+    expect(insp.all).toBe(true);
   });
 
   it("skips other file types and Office lock files", () => {

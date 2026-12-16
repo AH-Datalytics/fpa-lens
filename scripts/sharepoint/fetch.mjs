@@ -96,16 +96,18 @@ export const CATEGORIES = {
     dest: "data/sources/turf/{name}",
   },
   inspections: {
-    // Weekly river gate / valve inspection log (Nov 2026, agreed with Lawrence
-    // Williams and Kim Branch). Engineering keeps ONE running workbook and adds
-    // a row each week, editing it in place in SharePoint, so there is no date
-    // in the name to sort by. The folder holds only this workbook: take any
-    // .xlsx, newest upload wins, and save it under a fixed canonical name.
+    // River gate inspection workbooks from Engineering (Nov 2026, agreed with
+    // Lawrence Williams and Kim Branch). Names carry no reliable date, so any
+    // .xlsx in the folder matches. Since Dec 16 2026 Engineering keeps one
+    // workbook per period (river-gates_Oct-Dec_2026.xlsx, _Sep_2026,
+    // _Apr-Jun_2026), so EVERY workbook is an input (`all`) and the extractor
+    // merges them; "newest upload wins" would have read a past quarter.
     folder: `${ROOT}/Engineering/Inspections`,
     descriptor: "gate-inspections",
     ext: "xlsx",
     cadence: "weekly",
     anyName: true,
+    all: true,
     dest: "data/sources/inspections/{name}",
   },
 };
@@ -161,7 +163,11 @@ function nameRegex(cat) {
  * collapses a doubled extension, e.g. foo.xlsm.xlsm -> foo.xlsm.
  */
 export function normalizeName(name, cat) {
-  if (cat.anyName) return `${cat.descriptor}.${cat.ext}`;
+  if (cat.anyName) {
+    // Keep each upload distinct (several files feed one series), on a safe slug.
+    const stem = name.replace(/\.[^.]+$/, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase();
+    return `${cat.descriptor}__${stem || "file"}.${cat.ext}`;
+  }
   if (cat.flexibleMonth) {
     const fm = flexibleMonth(name);
     if (!fm) return name;

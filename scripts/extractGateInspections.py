@@ -30,7 +30,8 @@ defects at specific structures, so they are never read into the output. Gate
 IDs from the grid layout are used only to de-duplicate and never published.
 
 Usage:
-  python3 scripts/extractGateInspections.py [path-to-workbook.xlsx]
+  python3 scripts/extractGateInspections.py [workbook.xlsx ...]
+  (every workbook in the SharePoint folder is passed; grid workbooks are merged)
 """
 import datetime as dt
 import json
@@ -189,16 +190,35 @@ def cycle_for(d):
 
 
 def main():
-    path = os.path.expanduser(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_INPUT
-    if not os.path.exists(path):
-        raise SystemExit(f"ERROR: File not found: {path}")
-    print(f"Reading {path}...")
-    wb = openpyxl.load_workbook(path, data_only=True)
+    paths = [os.path.expanduser(a) for a in sys.argv[1:]] or [DEFAULT_INPUT]
+    for p in paths:
+        if not os.path.exists(p):
+            raise SystemExit(f"ERROR: File not found: {p}")
     warnings = []
-    grid_hits = parse_grid(wb, warnings)
-    if grid_hits is not None:
-        write_output(path, grid_output(path, grid_hits, warnings))
+    # Gate-grid workbooks (one per period since Dec 2026) are merged: hits from
+    # every file feed one series, and the cycle total stays DISTINCT gates, so
+    # a gate listed in two files counts once.
+    grid_hits, grid_paths, log_paths = [], [], []
+    for p in paths:
+        print(f"Reading {p}...")
+        hits = parse_grid(openpyxl.load_workbook(p, data_only=True), warnings)
+        if hits is None:
+            log_paths.append(p)
+        else:
+            grid_paths.append(p)
+            grid_hits.extend(hits)
+    if grid_paths:
+        if log_paths:
+            warnings.append(
+                f"{len(log_paths)} workbook(s) not in the gate-grid layout were ignored: "
+                + ", ".join(os.path.basename(p) for p in log_paths)
+            )
+        write_output(grid_paths[0], grid_output(grid_paths, grid_hits, warnings))
         return
+    if len(log_paths) > 1:
+        warnings.append(f"{len(log_paths)} weekly-log workbooks found; only the last one is read")
+    path = log_paths[-1]
+    wb = openpyxl.load_workbook(path, data_only=True)
 
     ws = wb[wb.sheetnames[0]]
     header_row, cols = find_columns(ws)
@@ -254,9 +274,10 @@ def main():
     write_output(path, out)
 
 
-def grid_output(path, hits, warnings):
-    """Gate-grid layout: weekly counts of filled cells, cycle total of
-    distinct gates."""
+def grid_output(paths, hits, warnings):
+    """Gate-grid layout: weekly counts of distinct gates, cycle total of
+    distinct gates. `paths` are every workbook the hits came from."""
+    hits = sorted(set(hits))  # same gate + week listed in two files counts once
     per_week = {}
     for week, _gate in hits:
         per_week[week] = per_week.get(week, 0) + 1
@@ -265,7 +286,7 @@ def grid_output(path, hits, warnings):
         for w, n in sorted(per_week.items())
     ]
     out = {
-        "source": os.path.basename(path),
+        "source": ", ".join(sorted(os.path.basename(p) for p in paths)),
         "sourceModified": os.environ.get("REFRESH_SOURCE_MODIFIED") or None,
         "latestWeekEnding": None,
         "riverGates": None,

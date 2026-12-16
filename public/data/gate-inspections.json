@@ -1,6 +1,6 @@
 {
-  "source": "gate-inspections.xlsx",
-  "sourceModified": "2026-12-14T14:46:15Z",
+  "source": "gate-inspections__river-gates-apr-jun-2026.xlsx, gate-inspections__river-gates-oct-dec-2026.xlsx, gate-inspections__river-gates-sep-2026.xlsx",
+  "sourceModified": "2026-12-16T18:02:46Z",
   "latestWeekEnding": "2026-12-10",
   "riverGates": {
     "periodStart": "2026-10-01",
@@ -9,6 +9,41 @@
     "weeksReported": 3
   },
   "weeks": [
+    {
+      "weekEnding": "2026-04-09",
+      "gatesInspected": 1,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-05-28",
+      "gatesInspected": 2,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-06-11",
+      "gatesInspected": 3,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-09-03",
+      "gatesInspected": 8,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-09-10",
+      "gatesInspected": 1,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-09-17",
+      "gatesInspected": 8,
+      "valvesExercised": null
+    },
+    {
+      "weekEnding": "2026-09-27",
+      "gatesInspected": 18,
+      "valvesExercised": null
+    },
     {
       "weekEnding": "2026-11-12",
       "gatesInspected": 3,
