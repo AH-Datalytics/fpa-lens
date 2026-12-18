@@ -1,11 +1,11 @@
 {
   "source": "gate-inspections__river-gates-apr-jun-2026.xlsx, gate-inspections__river-gates-oct-dec-2026.xlsx, gate-inspections__river-gates-sep-2026.xlsx",
-  "sourceModified": "2026-12-16T18:02:46Z",
+  "sourceModified": "2026-12-16T21:53:41Z",
   "latestWeekEnding": "2026-12-10",
   "riverGates": {
     "periodStart": "2026-01-01",
     "periodEnd": "2026-12-31",
-    "completed": 83,
+    "completed": 84,
     "weeksReported": 10
   },
   "weeks": [
@@ -46,7 +46,7 @@
     },
     {
       "weekEnding": "2026-11-12",
-      "gatesInspected": 3,
+      "gatesInspected": 4,
       "valvesExercised": null
     },
     {
@@ -66,7 +66,7 @@
       "year": 2026,
       "periodStart": "2026-01-01",
       "periodEnd": "2026-12-31",
-      "completed": 83,
+      "completed": 84,
       "weeksReported": 10,
       "latestWeekEnding": "2026-12-10"
     }

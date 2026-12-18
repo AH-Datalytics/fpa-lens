@@ -2,15 +2,15 @@
   "asOf": "December 2026",
   "source": "staffing_2026-12.xlsx",
   "headcount": {
-    "total": 318,
+    "total": 310,
     "filled": 265,
-    "vacancies": 53
+    "vacancies": 45
   },
   "departments": {
     "Maintenance": {
       "filled": 136,
-      "vacant": 22,
-      "total": 158
+      "vacant": 15,
+      "total": 151
     },
     "Operations": {
       "filled": 25,
@@ -39,8 +39,8 @@
     },
     "Human Resources": {
       "filled": 7,
-      "vacant": 1,
-      "total": 8
+      "vacant": 0,
+      "total": 7
     },
     "Information Technology": {
       "filled": 6,
